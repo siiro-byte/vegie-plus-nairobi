@@ -1,0 +1,2 @@
+sku,product,grade,unit,net_pack_weight_if_verified,branch_or_channel,regular_or_promotion,regular_price,currency,source_url_or_evidence_reference,observed_date,verification_status,review_date,notes
+[sku],[product],[comparable grade],[kg/g/bunch/pack],[verified net weight or not applicable],[Zucchini branch or channel],[regular or promotion],[verified regular price],[confirmed currency],[verified source],[observation date],[verification status],[review date],[comparability notes]

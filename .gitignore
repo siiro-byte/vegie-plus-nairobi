@@ -1,0 +1,21 @@
+# Local working files and private transaction data
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+/secrets/
+/private/
+/customer-records/
+/orders/
+/issued-documents/
+/staff-records/
+/supplier-evidence/
+/payment-records/
+/exports/
+/local/
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
