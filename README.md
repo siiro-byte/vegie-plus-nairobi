@@ -4,9 +4,11 @@ Also known as Vegetables Nairobi. Nairobi-based produce supply for households an
 **Status:** documentation baseline; not authorization to launch, quote prices or issue live billing documents.
 
 ## Start here
-Read [START.md](START.md) before working. This repository is the private source of truth for approved policies and reusable masters; it is not a customer database, live order system or accounting system.
+Read [MASTER_GUIDE.md](MASTER_GUIDE.md) for the business mandate, commercial intelligence objectives and governance, then [START.md](START.md) for task routing and applicable policies. This repository is the private source of truth for approved policies and reusable masters; it is not a customer database, live order system or accounting system. It supports evidence-based business development, procurement, pricing, profitability and operational decisions for B2B and B2C customers.
 
 ## Layout
+- [MASTER_GUIDE.md](MASTER_GUIDE.md) — governing business mandate, research standards and execution controls.
+- [START.md](START.md) — mandatory entry point and task routing.
 - [brand/BRAND_GUIDE.md](brand/BRAND_GUIDE.md) — identity, positioning and tone.
 - [brand/CUSTOMER_COMMUNICATION.md](brand/CUSTOMER_COMMUNICATION.md) — service language and communication rules.
 - [pricing/PRICING_POLICY.md](pricing/PRICING_POLICY.md) — two-tier pricing and approvals.
