@@ -80,5 +80,10 @@
 - Discover new/changed Nairobi events and advance procurement windows; verify event occurrence/status separately from actual purchasing entity and produce or flower demand. Public calendar and procurement sources checked via search index on 2026-12-13; no live buyer requirements or orders validated.
 - Preserve all existing schemas, commercial policies, billing/customer records and approvals. Event log is header-only; no paid services, contact, booking, registration, bids, purchasing, recurring research or commercial activation. Private mirror updates authorized; verify separately. Rollback baseline: 8582d18010322aa65568aa0655290a9a220d05c0.
 
+## 2026-12-13 — Regional development and emerging market intelligence
+- Owner-approved four new research files: intelligence/REGIONAL_DEVELOPMENT.md, intelligence/DEVELOPMENT_PROJECT_LOG.csv, skills/government-project-intelligence/SKILL.md and skills/emerging-market-intelligence/SKILL.md. Extend SOURCES.md, VEGIEPLUS_RESEARCH.md, RESEARCH_TOOLS_AND_SKILLS.md and changelog only.
+- National discovery of government/development-partner projects in designated marginalised and underserved areas, verified policy/geography, funding and project stages; assess relevant produce sourcing, institutional sales and distribution feasibility. Official public source entry points checked via search index on 2026-12-13; specific live project, disbursement, operative designation, buyer and supplier verification remains separate. ASAL authority exact access pending.
+- Preserve all previous research schemas, commercial/brand policies, delivery rates and customer/billing records. Header-only new log. No paid services, outreach, bids, purchases, travel, recurring monitoring or geographic expansion authorized. Private mirror updates authorized; verify separately. Rollback baseline: d77bbee223ca346d236883ee897ed8173141ee20.
+
 ## Future entries
 Record [revision date], [changed files], [reason], [evidence reference], [approver], [effective date] and [rollback reference]. Keep actual transaction records outside this repository.

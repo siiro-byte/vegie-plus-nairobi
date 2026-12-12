@@ -102,3 +102,21 @@ Public search-index evidence checked 2026-12-13 EAT; these are candidate calenda
 | UNON / official procurement | https://www.unon.org/en/content/doing-business-unon | Institutional procurement process; not evidence of a current event or produce requirement |
 
 Use existing PPIP/e-GP entries for official procurement checks. Further discovery: official hotel/conference venue calendars, county and sport association notices, other universities, public religious organization announcements, caterers, florists, event organizers and authorized concession/vendor pages. Ticketing and social listings are leads only. Verify event dates and purchasing organization separately; no assumed attendance, budget, volume or open opportunity. No paid access, private event data, outreach or automatic monitoring.
+
+## Regional development and emerging markets (2026-12-13)
+Public search-index evidence checked 2026-12-13 EAT; direct document/version, location, funding, progress and buyer verification must occur for each finding. Preserve earlier source statuses. These sources establish research entry points, not live commercial opportunities.
+
+| Source / authority | URL | Commercial research purpose |
+|---|---|---|
+| CRA mandate | https://cra.go.ke/mandate/ | Statutory role in marginalised-area policy |
+| CRA policy and criteria (second policy; historical reference) | https://cra.go.ke/2020/08/06/second-policy-and-criteria-for-sharing-revenue-among-marginalised-areas/ | Verify exact policy and eligible area against current operative instrument; do not assume historical policy remains current |
+| CRA consultation announcement (19 June 2026) | https://cra.go.ke/2026/06/19/cra-kicks-off-stakeholder-consultations-on-marginalisation-policy/ | Policy review lead; consultation does not establish final third-policy adoption |
+| CRA downloads | https://cra.go.ke/downloads/ | Locate operative policy, updates and fiscal strategy reviews |
+| Treasury Equalisation Fund portal | https://igfr.treasury.go.ke/site/equalization | Constitutional basic-service framework, programme and beneficiary project leads |
+| Treasury DPMIS projects | https://dpmis.treasury.go.ke/projects | Development-partner project references, scope, geography and partners |
+| Treasury DPMIS geographic insights | https://dpmis.treasury.go.ke/project-locations/county-regional-insights | County-level portfolio discovery, not proof of market demand |
+| National Irrigation Authority | https://www.irrigationauthority.go.ke/projects/ | Irrigation development and scheme evidence; verify crop readiness and production |
+| NAVCDP | https://navcdp.go.ke/about-us | Agricultural value-chain programme and implementer; verify participating locations/projects |
+| Controller of Budget | https://cob.go.ke/publications/ | County/national budget implementation and actual expenditure evidence |
+
+Additional candidate sources: exact current ASAL and Regional Development authority website (previously proposed https://www.asalrd.go.ke/; access and current jurisdiction pending); regional development authorities; official county CIDPs, ADPs, budget/procurement plans and progress reports; implementing agencies and development-partner procurement registers; existing PPIP/e-GP routes. Verify actual documents, policy designation at appropriate local unit, funding source and stage. ASAL status and Equalisation Fund designation are not interchangeable. Do not assume that agricultural/education/commercial projects are financed by the Equalisation Fund. No live buyer, crop volume, disbursement, expenditure or project implementation validated by this registry.

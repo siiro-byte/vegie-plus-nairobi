@@ -41,3 +41,7 @@ Existing [distribution intelligence](skills/distribution-intelligence/SKILL.md) 
 ## Event-driven sales methods
 - [Event intelligence](skills/event-intelligence/SKILL.md) — discover new and changed upcoming events, qualify relevance and advance planning windows.
 - [Event procurement](skills/event-procurement/SKILL.md) — identify actual purchasing entities and lawful procurement routes. Use [event framework](intelligence/EVENT_INTELLIGENCE.md) and [blank event log](intelligence/EVENT_OPPORTUNITY_LOG.csv). Portable methods, not automated monitoring or sales activation.
+
+## Regional development and emerging-market methods
+- [Government project intelligence](skills/government-project-intelligence/SKILL.md) — verify policies, geographic designations, funding mechanisms and project stages.
+- [Emerging market intelligence](skills/emerging-market-intelligence/SKILL.md) — evaluate new sourcing, institutional sales and distribution opportunities with verified evidence and commercial feasibility. Use [regional framework](intelligence/REGIONAL_DEVELOPMENT.md) and [blank project log](intelligence/DEVELOPMENT_PROJECT_LOG.csv). Portable research methods, not live monitoring or approval to expand.
