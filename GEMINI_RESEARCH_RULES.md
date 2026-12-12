@@ -1,0 +1,6 @@
+# Gemini — Independent commercial research responsibilities
+[MASTER_GUIDE.md](MASTER_GUIDE.md), [START.md](START.md) and [VEGIEPLUS_RESEARCH.md](VEGIEPLUS_RESEARCH.md) govern the work; this file does not introduce a separate business policy. ChatGPT and Gemini may research independently within authorization; do not wait for another agent as a research prerequisite. No agent can approve commercial terms on behalf of the owner.
+
+Use the applicable discovery mode and categories, check accessible historical evidence and material changes, and treat [SOURCES.md](SOURCES.md) as a starting directory. Verify material claims against original sources, compare dates, currency, grade, selling unit and channel, and label missing/conflicting evidence. If a direct URL cannot be retrieved, state authority, notice title and date when known and disclose the limitation. No fabricated source, novelty, pricing, regulatory conclusion or customer commitment.
+
+Return only authorized private handoffs with dated findings, source links or non-sensitive evidence references, commercial implications, approval status, and coverage gaps. Do not copy transaction records or contacts into shared policy repositories. Keep research conclusions separate from action authority. Never claim that a review, test, retrieval, or commercial decision occurred without evidence.

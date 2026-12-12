@@ -14,5 +14,11 @@
 - Effective date for live commercial policies: [PLACEHOLDER: Owner-approved effective date].
 - Rollback reference for reference updates: 195045144f750ff2f4d7a06753316b1e73c20fee; pre-guide baseline: 3fe739ae1327087a8422f96d17e756e0b2327dce.
 
+## 2026-12-12 — Phase 1 commercial research infrastructure
+- Added VEGIEPLUS_RESEARCH.md, SOURCES.md, RESEARCH_CONNECTIONS_REGISTER.md, RESEARCH_TOOLS_AND_SKILLS.md, GEMINI.md, GEMINI_RESEARCH_RULES.md, intelligence/RESEARCH_LOG.csv and REPOSITORY_TEST_REPORT.md.
+- Updated START.md and README.md routing and this changelog only. Existing master guide, operating policies, pricing/compliance masters and billing templates preserved.
+- Evidence: live repository comparison with Travel Alerts.ke and source-access preflight; direct-retrieval failures recorded in SOURCES.md. Owner requested update following Phase 1 recommendation; scope limited to documentation. No commercial activation, shared repository update, customer records or Crosswalk synchronization.
+- Rollback baseline: 6af9ee2d19b865d6eb8b8cc3d97bb0dec5ec1af2. Actual validation results to be reported after commit. Live effective date remains [PLACEHOLDER: Owner-approved effective date].
+
 ## Future entries
 Record [revision date], [changed files], [reason], [evidence reference], [approver], [effective date] and [rollback reference]. Keep actual transaction records outside this repository.

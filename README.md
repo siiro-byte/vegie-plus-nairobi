@@ -28,6 +28,15 @@ Read [MASTER_GUIDE.md](MASTER_GUIDE.md) for the business mandate, commercial int
 - [templates/DELIVERY_NOTE.md](templates/DELIVERY_NOTE.md), [templates/PROFORMA_INVOICE.md](templates/PROFORMA_INVOICE.md), [templates/INVOICE.md](templates/INVOICE.md), [templates/RECEIPT.md](templates/RECEIPT.md) — blank masters only.
 - [CHANGELOG.md](CHANGELOG.md) — policy revision history; .gitignore excludes common sensitive working files.
 
+## Commercial research infrastructure
+- [VEGIEPLUS_RESEARCH.md](VEGIEPLUS_RESEARCH.md) — research sequence, coverage, freshness and decision outputs.
+- [SOURCES.md](SOURCES.md) — living produce-business source directory; availability limits visible.
+- [RESEARCH_CONNECTIONS_REGISTER.md](RESEARCH_CONNECTIONS_REGISTER.md) — access and cost boundaries.
+- [RESEARCH_TOOLS_AND_SKILLS.md](RESEARCH_TOOLS_AND_SKILLS.md) — selective shared method references.
+- [GEMINI.md](GEMINI.md) and [GEMINI_RESEARCH_RULES.md](GEMINI_RESEARCH_RULES.md) — independent agent routing.
+- [intelligence/RESEARCH_LOG.csv](intelligence/RESEARCH_LOG.csv) — blank non-sensitive findings schema; not a transaction database.
+- [REPOSITORY_TEST_REPORT.md](REPOSITORY_TEST_REPORT.md) — validation scope and evidence gaps.
+
 ## Placeholder register
 Replace descriptive bracketed placeholders only with verified evidence and owner approval. Never interpret an unknown price, cost, tax, fee or allowance as zero. Use kg, g, bunch or pack consistently; never convert packs or bunches to weight without verified net content.
 
