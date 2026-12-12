@@ -15,6 +15,11 @@ Directory only, not evidence of current prices, legal obligations or business re
 | KEBS / candidate primary authority | https://www.kebs.org/ | Applicable standards and measurement-related evidence; confirm competent authority | Pending; direct retrieval failed 2026-12-12 |
 | Kenya Law / candidate primary legal source | https://new.kenyalaw.org/ | Original legal instruments, amendments and effective dates | Pending; direct retrieval failed 2026-12-12 |
 | Nairobi County / candidate local authority | https://nairobi.go.ke/ | Local permits, market and public-health notices | Pending; direct retrieval failed 2026-12-12 |
+| KNBS CPI Explorer / official statistics | https://cpiexplorer.knbs.or.ke/ | Inflation and food index context, not individual SKU prices | Search-index evidence checked 2026-12-12; exact data retrieval pending |
+| AFA IMIS / official system | https://imis.afa.go.ke/ | Agricultural market/industry information; access and dataset coverage to verify | Search-index evidence checked 2026-12-12; exact data retrieval pending |
+| SAFIC AgriIntel / university aggregator | https://saficai.strathmore.edu/ | Agricultural markets, county trends and source discovery; trace original series | Search-index evidence checked 2026-12-12; exact data retrieval pending |
+| Kenya e-GP / official procurement portal | https://egpkenya.go.ke/ | Tender discovery and supplier process; verify individual notice and eligibility | Search-index evidence checked 2026-12-12; exact data retrieval pending |
+| FEWS NET / market and food security data | https://fews.net/data/markets-and-trade | Staple food market trends and regional supply context; not a live supplier quote | Search-index evidence checked 2026-12-12; exact data retrieval pending |
 
 ## Additional discovery categories (not confirmed sources)
 Direct wholesale market and supplier quotes; relevant county market and agricultural offices; agricultural research institutions; relevant sourcing-corridor road notices; hospitality associations and procuring entities' official sites; independently verified local retailers. Confirm source identity, scope, channel, observation date and accessibility before listing. No private supplier contacts, negotiated prices or customer records in Git.

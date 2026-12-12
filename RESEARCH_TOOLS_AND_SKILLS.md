@@ -15,3 +15,18 @@ Use [MASTER_GUIDE.md](MASTER_GUIDE.md) and [VEGIEPLUS_RESEARCH.md](VEGIEPLUS_RES
 | Context, security and completion | [Context health check](https://github.com/siiro-byte/Chatgpt.-Md/blob/d75bdbb6e3f7389d328e23a980778c43f99a1b08/agent-skills/muse/context-health-check/SKILL.md), [security review](https://github.com/siiro-byte/Chatgpt.-Md/blob/d75bdbb6e3f7389d328e23a980778c43f99a1b08/agent-skills/muse/security-review/SKILL.md), [verification before completion](https://github.com/siiro-byte/Chatgpt.-Md/blob/d75bdbb6e3f7389d328e23a980778c43f99a1b08/agent-skills/muse/verification-before-completion/SKILL.md) |
 
 Check current applicability, source status, authorizations and access before using. General research methods do not supersede Vegie Plus pricing, compliance, record security, or approval rules. No separate live model execution test for these references in this project. If a reference is missing or inaccessible, disclose and use the governing canonical method; never assert installation.
+
+## Vegie Plus task skills
+Use the relevant portable skill below after canonical research routing; do not duplicate research or assume platform installation.
+- [Compare current Nairobi produce prices](skills/market-price-intelligence/SKILL.md)
+- [Assess candidate suppliers and sourcing costs](skills/procurement-intelligence/SKILL.md)
+- [Find institutional purchasing opportunities](skills/b2b-lead-generation/SKILL.md)
+- [Compare produce suppliers by segment](skills/competitor-intelligence/SKILL.md)
+- [Discover eligible produce supply tenders](skills/tender-intelligence/SKILL.md)
+- [Track harvest patterns and supply risks](skills/seasonal-produce-intelligence/SKILL.md)
+- [Evaluate product and order contribution](skills/profitability-analysis/SKILL.md)
+- [Identify household delivery opportunities](skills/residential-market-intelligence/SKILL.md)
+- [Assess delivery coverage and route economics](skills/distribution-intelligence/SKILL.md)
+- [Verify applicable produce business rules](skills/regulatory-intelligence/SKILL.md)
+
+[Optional upstream repository registry](intelligence/REPOSITORY_REGISTRY.md) — reference-only software candidates. No deployment approved.

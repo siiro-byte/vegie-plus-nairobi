@@ -26,5 +26,9 @@
 - Owner requested completion of the update after Phase 1. Scope is documentation, registry routing and verified private mirror synchronization, not operational activation, transactions or paid activity.
 - Rollback baseline: 7384e40f29699362b43ad84f2270d55a33889db9. Live effective date remains [PLACEHOLDER: Owner-approved effective date].
 
+## 2026-12-12 — Research skill and upstream reference extension
+- Added ten portable task skills and intelligence/REPOSITORY_REGISTRY.md; extended RESEARCH_TOOLS_AND_SKILLS.md routing and SOURCES.md with five indexed source references. No duplicate research guide, source registry or evidence schema created.
+- Owner requested update; documentation and private handoff only. No software installation, recurring research, paid activity or operational approval. Source-index checks are not verified current data. Rollback baseline: edd3c4a89ed2777889450bcbc1a4bb5f72a4ed7e.
+
 ## Future entries
 Record [revision date], [changed files], [reason], [evidence reference], [approver], [effective date] and [rollback reference]. Keep actual transaction records outside this repository.
