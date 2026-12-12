@@ -1,0 +1,7 @@
+---
+name: event-intelligence
+description: Discover and qualify upcoming Nairobi events for fresh produce and flower sales opportunities.
+---
+# Discover upcoming commercial events
+Portable research instruction, not a scheduled capability. Read [master guide](../../MASTER_GUIDE.md), [research procedure](../../VEGIEPLUS_RESEARCH.md), [sources](../../SOURCES.md), [access register](../../RESEARCH_CONNECTIONS_REGISTER.md) and [event intelligence](../../intelligence/EVENT_INTELLIGENCE.md).
+Search first-party venues, organizers, universities, institutional calendars, trade fairs, sport and hospitality sources for relevant upcoming events and materially changed listings. Verify announcement, event dates, location, current status, prior coverage and source links; do not use expired listings as new opportunities. Group into 1–7, 8–30, 31–90 days and longer planning windows (91 days–12 months); actual buyer deadline takes precedence. Same-day/ongoing only with evidenced supply window. Identify plausible produce, herbs, spices and flower categories but label inferred relevance as hypothesis. Event size is not an order quantity. Apply [event procurement](../event-procurement/SKILL.md) to qualify actual buyers. Report concise priority findings, dates, EAT check, direct evidence, gaps and approval prerequisites using the blank [event log](../../intelligence/EVENT_OPPORTUNITY_LOG.csv). No personal event data, outreach, purchases, paid access or recurring work.

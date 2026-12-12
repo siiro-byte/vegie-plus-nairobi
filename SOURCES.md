@@ -86,3 +86,19 @@ Search-index evidence checked 2026-12-13 EAT; direct access and live quotes/cove
 | Uber Eats / marketplace | https://www.ubereats.com/ke/store/naivas-foodmarket-greenspan-mall/UtIW4W4_Xym2JkRQNUnL4g?undefined=undefinedx | Merchant listing lead; not confirmed dispatch or location-specific fee |
 
 Further candidates: Uber Courier, Bolt, Glovo, Nairobi Fulfilment Centre, Greenspoon, Carrefour, Naivas, Quickmart; official KURA, KeNHA, county road notices, meteorological notices, CA licensing records and public routing tools. Verify exact first-party pages, current availability, applicable dates and mode before use. Distinguish public rates, estimates, actual quotations, actual times, historic traffic and inferred demand. No paid APIs, bookings, access bypass or outreach.
+
+## Event-driven commercial opportunity sources (2026-12-13)
+Public search-index evidence checked 2026-12-13 EAT; these are candidate calendars and procurement directories, not verified live produce orders, event attendance or approved buyer relationships. Retrieve exact event and buyer notices before using; preserve previous source statuses.
+
+| Source / class | URL | Commercial discovery |
+|---|---|---|
+| Sarit Expo Centre / venue | https://www.saritexpo.com/events | Dated exhibition, conference and event listings; check organizer and foodservice buyer |
+| KICC / venue | https://kicc.co.ke/kicc-events/ | Conference and exhibition calendar; check completeness and dates |
+| KICC / procurement authority | https://kicc.co.ke/tenders/ | Public tenders, supplier registration and catering procurement leads; verify deadlines and produce relevance |
+| Agricultural Society of Kenya / organizer | https://ask.co.ke/activities/ | Show and event dates, including future annual editions when published |
+| Agricultural Society of Kenya / organizer | https://events.ask.co.ke/ | Individual event notices; check dates and vendor process |
+| Ken Expo / organizer | https://www.ken-expo.com/our-events-calendar/ | Exhibition planning windows; verify Nairobi scope and exact organizer notices |
+| University of Nairobi / institution | https://academics.uonbi.ac.ke/news | Graduation and academic event announcements; separately verify buyer and procurement need |
+| UNON / official procurement | https://www.unon.org/en/content/doing-business-unon | Institutional procurement process; not evidence of a current event or produce requirement |
+
+Use existing PPIP/e-GP entries for official procurement checks. Further discovery: official hotel/conference venue calendars, county and sport association notices, other universities, public religious organization announcements, caterers, florists, event organizers and authorized concession/vendor pages. Ticketing and social listings are leads only. Verify event dates and purchasing organization separately; no assumed attendance, budget, volume or open opportunity. No paid access, private event data, outreach or automatic monitoring.

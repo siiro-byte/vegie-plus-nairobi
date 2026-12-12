@@ -37,3 +37,7 @@ Use the relevant portable skill below after canonical research routing; do not d
 
 ## Logistics and market geography methods
 Existing [distribution intelligence](skills/distribution-intelligence/SKILL.md) and [residential market intelligence](skills/residential-market-intelligence/SKILL.md) route to [logistics framework](intelligence/LOGISTICS_INTELLIGENCE.md), [market geography](intelligence/MARKET_GEOGRAPHY.md) and three header-only delivery research schemas. Research methods, not deployed routing/courier integrations.
+
+## Event-driven sales methods
+- [Event intelligence](skills/event-intelligence/SKILL.md) — discover new and changed upcoming events, qualify relevance and advance planning windows.
+- [Event procurement](skills/event-procurement/SKILL.md) — identify actual purchasing entities and lawful procurement routes. Use [event framework](intelligence/EVENT_INTELLIGENCE.md) and [blank event log](intelligence/EVENT_OPPORTUNITY_LOG.csv). Portable methods, not automated monitoring or sales activation.

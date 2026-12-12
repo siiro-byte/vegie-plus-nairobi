@@ -75,5 +75,10 @@
 - Matched courier quotes, timing, traffic, cost and customer fee comparisons; map verified locations and coverage of online ordering companies to identify candidate markets. Public source leads checked; live quotes, routes, demand volumes and profitability not validated.
 - Preserve existing delivery and pricing policies, schemas, billing/compliance records and approvals. No paid services, bookings, outreach, recurring research or commercial activation. Private mirror updates authorized; verify separately. Rollback baseline: dd8a974dea838624ae64cd89705299d82e075155.
 
+## 2026-12-13 — Event-driven sales intelligence
+- Owner-approved four new research files: intelligence/EVENT_INTELLIGENCE.md, intelligence/EVENT_OPPORTUNITY_LOG.csv, skills/event-intelligence/SKILL.md and skills/event-procurement/SKILL.md. Extend SOURCES.md, VEGIEPLUS_RESEARCH.md, RESEARCH_TOOLS_AND_SKILLS.md, skills/b2b-lead-generation/SKILL.md and this changelog only.
+- Discover new/changed Nairobi events and advance procurement windows; verify event occurrence/status separately from actual purchasing entity and produce or flower demand. Public calendar and procurement sources checked via search index on 2026-12-13; no live buyer requirements or orders validated.
+- Preserve all existing schemas, commercial policies, billing/customer records and approvals. Event log is header-only; no paid services, contact, booking, registration, bids, purchasing, recurring research or commercial activation. Private mirror updates authorized; verify separately. Rollback baseline: 8582d18010322aa65568aa0655290a9a220d05c0.
+
 ## Future entries
 Record [revision date], [changed files], [reason], [evidence reference], [approver], [effective date] and [rollback reference]. Keep actual transaction records outside this repository.

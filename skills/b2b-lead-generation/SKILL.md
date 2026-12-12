@@ -10,3 +10,6 @@ Search official organization sites, openings, procurement notices and institutio
 
 ## Output
 Qualified prospect category, public organizational source, evidence of need, fit, risks and proposed next step; no outreach. Include direct sources, observation/check dates in EAT, evidence status, commercial impact and approval requirements. Keep confidential records outside Git. No paid or recurring activity without approval.
+
+## Event-driven institutional demand
+For events and catering leads use [event intelligence](../../intelligence/EVENT_INTELLIGENCE.md), [event discovery skill](../event-intelligence/SKILL.md) and [event procurement skill](../event-procurement/SKILL.md). Verify event dates/status and actual buyer role, procurement deadline and product need independently; target caterers, venue kitchens, concessionaires, institutions and florists only when evidence supports fit. No inferred order volumes, outreach or sales commitments. Record qualified evidence and approval prerequisites using the event log in approved storage.
