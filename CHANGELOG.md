@@ -65,5 +65,10 @@
 - Gemini and other agents pick this up through VEGIEPLUS_RESEARCH.md; no separate agent test has been run. The vegieplusbilling Crosswalk mirror is not updated by this change; synchronization remains pending. Live effective date remains [PLACEHOLDER: Owner-approved effective date].
 - Rollback baseline: c41e0ebb98ea8559baed9eed3a5057edba77781f.
 
+## 2026-12-13 — Supplier-led economic intelligence and price forecasting
+- Owner-approved five new documentation files: intelligence/ECONOMIC_INTELLIGENCE.md, intelligence/PRICE_FORECASTING.md, intelligence/PRICE_FORECAST_LOG.csv, skills/economic-intelligence/SKILL.md and skills/price-forecasting/SKILL.md. Extend SOURCES.md, VEGIEPLUS_RESEARCH.md, RESEARCH_TOOLS_AND_SKILLS.md and this changelog only.
+- Prioritize large commercial growers, aggregators, distributors, importers, exporters and flower suppliers; consumers are secondary. Introduce 30/60/90-day and six-month conditional scenarios, supplier cost exposure and out-of-sample validation requirements. New source leads indexed 2026-12-13; no live dataset or numerical forecast validated.
+- Preserve general research and price-risk schemas, pricing/compliance/billing masters and operational approvals. No paid calls, outreach, model deployment, recurring research, actual price records or automatic repricing authorized. Private mirror catch-up authorized; verify separately before claiming synchronization. Rollback baseline: f5e4d886761d603b22b494cb4a5316cbd105ad63.
+
 ## Future entries
 Record [revision date], [changed files], [reason], [evidence reference], [approver], [effective date] and [rollback reference]. Keep actual transaction records outside this repository.

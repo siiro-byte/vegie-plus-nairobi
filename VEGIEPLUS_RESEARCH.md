@@ -37,3 +37,6 @@ Applies to every research report shown to the owner. It governs layout only; the
 6. Use plain, short sentences readable on a phone; no process or tool narration and no invented scores.
 7. State "no qualifying findings" and "research incomplete" as separate outcomes.
 8. Keep the summary to about one phone screen; give detail on request.
+
+## Supplier economic intelligence and forecasting routing
+For economic changes affecting produce procurement or price projections, retrieve [intelligence/ECONOMIC_INTELLIGENCE.md](intelligence/ECONOMIC_INTELLIGENCE.md), [intelligence/PRICE_FORECASTING.md](intelligence/PRICE_FORECASTING.md), [intelligence/PRICE_FORECAST_LOG.csv](intelligence/PRICE_FORECAST_LOG.csv), the updated [source registry](SOURCES.md) and applicable pricing and price-risk methods before research. Prioritize large growers, aggregators, wholesale distributors, importers, exporters and flower suppliers; consumer demand and retail CPI are secondary. Use 30/60/90-day and six-month horizons, validated history and explicit scenarios or pending status. Preserve the two existing CSV schemas and all actual records outside Git. No model deployment, recurring research, automatic pricing or paid calls authorized.

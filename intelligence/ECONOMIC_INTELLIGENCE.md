@@ -1,0 +1,15 @@
+# Supplier-led economic intelligence
+Status: documentation and research method only. Follow [MASTER_GUIDE.md](../MASTER_GUIDE.md), [VEGIEPLUS_RESEARCH.md](../VEGIEPLUS_RESEARCH.md), [SOURCES.md](../SOURCES.md) and [sourcing policy](../procurement/SOURCING_POLICY.md).
+
+## Priority and scope
+Focus on large commercial growers, estates, producer cooperatives, aggregators, wholesale distributors, importers, exporters and flower growers supplying or influencing Nairobi and relevant sourcing corridors. Establish scale and actual commodity/market role from public evidence; do not infer size from a directory entry. Monitor vegetables, fruits, herbs, spices, flowers and imported/exported produce. Consumers and retail demand are secondary context, not the primary economic signal. Zucchini remains a comparable retail benchmark, not a wholesale cost proxy.
+
+## Economic signals
+- Supplier production: planting/harvest calendars, acreage and output where disclosed, irrigation/water constraints, crop health, quality, packing and cold-chain capacity, expansion/closure and supply allocation. Distinguish large suppliers' own announcements and independently verified facts from sector commentary.
+- Input costs: fertilizer, seeds, pesticides, energy, labour, packaging and equipment; track specific grades, units, effective dates and actual supplier exposure. Verify subsidy eligibility and applicability; never assume large growers benefit.
+- Trade: imported produce/input currency exposure, freight, border delays, duties, phytosanitary requirements, export market demand and crop allocation; a rise in exports does not by itself prove a local shortage.
+- Transport and financing: EPRA diesel/electricity notices, CBK exchange rates and financing indicators, freight/cold-chain costs, supplier payment terms when authorized, and working capital pressure. Macro rates are not actual borrowing costs or delivered supplier quotes.
+- Producer-level indices and wholesale/farm-gate prices: KNBS agriculture/producer/import price series where applicable, AFA/KAMIS and verified supplier/market evidence. CPI, household demand and retail prices are secondary checks, not SKU-level forecast inputs unless demonstrably relevant.
+
+## Evidence and output
+Identify supplier/segment, crop, grade, source geography/corridor, channel, date EAT, source URL, affected cost or volume driver, direction, horizon and evidence status. Prefer company notices/reports and direct public supplier evidence, official authorities and credible independent corroboration. Association and trade directories establish candidate roles, not actual scale, availability, volumes or prices. Do not infer confidential financials, supplier contracts or stock. Record missing data, conflicting observations, lag and potential offsetting effects. Separate verified events from prospective impact and assess materiality to landed saleable cost. Use [PRICE_FORECASTING.md](PRICE_FORECASTING.md) when projections are requested. No paid API, scraping behind restrictions, outreach, recurring monitoring, purchase or pricing changes without explicit approval.

@@ -55,3 +55,17 @@ This is a use-case mapping, not a new access check. All original 2026-12-12 acce
 - Retail prices and wholesale/farm-gate quotes require dated manual/spot checks or directly accessible item evidence; verify market, grade, unit, channel and regular versus promotional terms. Do not infer pack weights or missing prices.
 - No confirmed live wholesale/farm-gate feed or validated multi-month SKU price forecast is established by this registry. Verify current datasets, dates, commodity coverage and risk drivers separately for each horizon; leave unsupported fields blank or mark unverified as applicable.
 - Use zero paid APIs for this research workflow. Do not bypass access restrictions, initiate paid services, scrape or contact suppliers without separate owner approval. Record gaps and manual dependencies; forecasts and regulatory indicators are not confirmed outcomes or compliance determinations.
+
+## Supplier-led economic and forecasting sources (2026-12-13)
+Search-index leads identified on 2026-12-13 EAT; exact dataset coverage, historical completeness and direct retrieval remain pending. Preserve all previous statuses. Use these with the existing horizon mapping; do not infer prices or supplier scale.
+
+| Source / class | Exact discovery URL | Current upstream indicator | 1-2m / 3-6m relevance |
+|---|---|---|---|
+| CBK weekly bulletin / official | https://centralbank.go.ke/publications/releases/weekly-bulletin/ | Exchange-rate and financing indicators | Imported inputs/produce and working capital exposure; verify pass-through |
+| EPRA monthly pump prices / official | https://www.epra.go.ke/EPRA%20Pump%20Prices | Dated fuel notices | Supplier freight and distribution costs; verify effective period and cost share |
+| KNBS producer price indices / official | https://www.knbs.or.ke/all-reports/producer-price-indices/ | Producer/agriculture/import series where available | Upstream inflation and input pressure; not individual SKU forecasts |
+| FPEAK membership / trade association | https://fpeak.org/membership/ | Candidate growers/exporters and service providers | Export allocation, trade and supplier signals; verify actual scale and role |
+| Kenya Flower Council growers / trade association | https://kenyaflowercouncil.org/index.php/membership/growers-producers | Candidate floriculture producers | Production, export and logistics signals; verify supplier-specific evidence |
+| Kenya Trade Portal / official directory | https://www.kenyatradeportal.go.ke/buy-from-kenya/suppliers/p/field_county_value/All/field_products_ref_target_id/24410/destination/faq/page/32/order/field_county/sort/faq | Candidate horticultural suppliers | Discover major suppliers then verify company-level information; no size, stock or quote inferred |
+
+Prioritize direct public announcements, reports, rate cards and verified production/input evidence from large growers, distributors, importers, exporters and flower suppliers. Monitor fertilizer and seed via applicable official Ministry/NCPB notices and supplier evidence; validate exact notices, scope and applicability before use. Consumer CPI is secondary context. No new data feed or model validation established.

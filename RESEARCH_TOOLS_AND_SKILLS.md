@@ -30,3 +30,7 @@ Use the relevant portable skill below after canonical research routing; do not d
 - [Verify applicable produce business rules](skills/regulatory-intelligence/SKILL.md)
 
 [Optional upstream repository registry](intelligence/REPOSITORY_REGISTRY.md) — reference-only software candidates. No deployment approved.
+
+## Supplier economic and forecasting methods
+- [Supplier-led economic intelligence](skills/economic-intelligence/SKILL.md) — monitor large supplier production, input costs, trade, freight and financing.
+- [Price forecasting](skills/price-forecasting/SKILL.md) — supplier-level scenarios, baseline comparison and backtesting. These are portable instructions, not a deployed forecasting engine.
