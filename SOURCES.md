@@ -26,3 +26,32 @@ Direct wholesale market and supplier quotes; relevant county market and agricult
 
 ## Maintenance
 Record geography, category, source class, URL, language, last successful retrieval date, link/access status, scope and limitations. Preserve earlier entries when superseded; check exact material pages during research. A listed link is not proof of current data. Prefer original authoritative evidence; social posts and third-party listings are leads. No paid data, scraping or outreach without owner approval. Use existing benchmark and compliance masters; do not duplicate price values or regulatory approvals here.
+
+## Current price tracking vs. next-few-months supply & cost indicators (2026-12-12)
+This is a use-case mapping, not a new access check. All original 2026-12-12 access statuses and limitations in the registry above remain unchanged.
+
+| Registered source | Current price tracking | Short-term (1-2m) supply/cost signals | Medium-term (3-6m) supply/cost signals |
+|---|---|---|---|
+| Zucchini | Comparable regular Nairobi SKU prices; verify channel/date | Indirect shelf availability only; spot checks | Not a forecast source |
+| Carrefour Kenya | Secondary retail comparison; verify store/channel/pack | Indirect shelf availability only; spot checks | Not a forecast source |
+| KAMIS | Candidate dated market-price series; verify units/coverage | Candidate market/seasonal series context | Candidate seasonal history; not a forecast without supporting evidence |
+| AFA IMIS | Candidate current/historical market-industry data | Candidate supply/industry indicators | Candidate seasonal/industry indicators; dataset coverage pending |
+| SAFIC AgriIntel | Secondary discovery and county/market trend context | Candidate county/market trends | Candidate seasonal trend context; trace original series |
+| FEWS NET | Not a live supplier quote; staple market context only | Regional staple supply/market trends | Regional staple supply/market outlooks; verify commodity coverage |
+| KNBS | Macro food indices only; not SKU prices | Inflation and cost environment | Historical inflation and cost context; not SKU forecasts |
+| KNBS CPI Explorer | Macro food indices only; not SKU prices | Inflation and cost environment | Historical inflation and cost context; not SKU forecasts |
+| Kenya Meteorological Department | Not a price series | Agrometeorology and weather risk | Seasonal weather and agricultural risk; forecast not realized shortage |
+| Agriculture and Food Authority (AFA) | Not a direct price series | Relevant horticultural industry notices | Industry/regulatory supply and cost signals where dated and applicable |
+| KEPHIS | Not a price series | Plant-health and quality notices affecting supply | Plant-health and trade risk where supported |
+| KRA | Not a price series | Applicable tax/e-invoicing cost notices | Dated tax/regulatory cost changes; verify applicability |
+| KEBS | Not a price series | Applicable standards and measurement changes | Dated standards-related operating costs; verify applicability |
+| Kenya Law | Not a price series | Operative legal changes affecting costs/supply | Dated future-effective legal changes; verify applicability |
+| Nairobi County | Not a price series | Local permit, market and public-health notices | Dated local operating-cost or market changes |
+| PPIP | Tender discovery only | Not a price or supply indicator | Not a price or supply indicator |
+| Kenya e-GP | Tender discovery only | Not a price or supply indicator | Not a price or supply indicator |
+
+### Access limitations and verification
+- Use the exact registered URLs and original access statuses above. Retrieved page text does not establish live prices, inventory, forecasts or operative compliance requirements. Indexed-only, failed and pending sources remain unverified for exact datasets until direct evidence is obtained.
+- Retail prices and wholesale/farm-gate quotes require dated manual/spot checks or directly accessible item evidence; verify market, grade, unit, channel and regular versus promotional terms. Do not infer pack weights or missing prices.
+- No confirmed live wholesale/farm-gate feed or validated multi-month SKU price forecast is established by this registry. Verify current datasets, dates, commodity coverage and risk drivers separately for each horizon; leave unsupported fields blank or mark unverified as applicable.
+- Use zero paid APIs for this research workflow. Do not bypass access restrictions, initiate paid services, scrape or contact suppliers without separate owner approval. Record gaps and manual dependencies; forecasts and regulatory indicators are not confirmed outcomes or compliance determinations.
