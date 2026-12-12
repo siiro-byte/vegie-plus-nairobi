@@ -36,5 +36,12 @@
 - Approval/scope: owner-authorized documentation-only update; no live commercial release, external outreach, paid calls, or automatic research authorized. Pricing, compliance and billing masters, customer/transaction data, and operational approvals remain untouched.
 - Prior commit baseline preserved for rollback: `87fe66babda97f80559d4d4efe612a616318bb11`. Corresponding private Crosswalk mirror update is authorized; verification is recorded separately after commit.
 
+## 2026-12-12 — Produce price and forward-risk register
+- Owner-approved documentation-only change: create intelligence/PRICE_RISK_LOG.csv (17 fields, header only), extend intelligence/MARKET_INTELLIGENCE.md with evidence, comparable-price, calculation and 1-2/3-6 month risk rules, and update this changelog. Preserve intelligence/RESEARCH_LOG.csv and all other files.
+- No illustrative price records, actual prices, live commercial terms, paid calls, automatic research or external configuration changes authorized. Source-specific access and data gaps remain subject to existing research rules; no new source verification claimed.
+- GitHub and the vegieplusbilling Crosswalk mirror are the approved targets. Reconcile changelog history by retaining the research skill/upstream reference and Gemini retrieval sections already present in GitHub. Scope does not certify synchronization of any other files.
+- Evidence: owner approval in this conversation; schema and rules commits eab27c87d9c0ceaa05b9b2306c1484f77605dc40 and 41cbaa8126a0de51dc3c1d2d51d2e4abe3bac96b. Verify mirror contents and preserved research log after writes.
+- Rollback: revert the three scoped GitHub changes and restore prior Crosswalk versions (market intelligence v1, changelog v2; the price-risk file did not previously exist). Live commercial effective date remains [PLACEHOLDER: Owner-approved effective date].
+
 ## Future entries
 Record [revision date], [changed files], [reason], [evidence reference], [approver], [effective date] and [rollback reference]. Keep actual transaction records outside this repository.
