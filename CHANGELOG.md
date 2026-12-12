@@ -60,5 +60,10 @@
 - No bids, payments, outreach or commercial approvals authorized. The vegieplusbilling Crosswalk mirror is not updated by this change; synchronization remains pending. Live effective date remains [PLACEHOLDER: Owner-approved effective date].
 - Rollback baseline: 52c8f736f89b37fa1084adf0a75be9797819d480.
 
+## 2026-12-13 — Research presentation standard
+- Owner-approved documentation-only change: added a research presentation standard (answer first, capped findings, price and tender tables, explicit gaps, plain language) to VEGIEPLUS_RESEARCH.md and pointed step 7 to it; updated this changelog. No other files changed. Evidence, status and verification rules are unchanged.
+- Gemini and other agents pick this up through VEGIEPLUS_RESEARCH.md; no separate agent test has been run. The vegieplusbilling Crosswalk mirror is not updated by this change; synchronization remains pending. Live effective date remains [PLACEHOLDER: Owner-approved effective date].
+- Rollback baseline: c41e0ebb98ea8559baed9eed3a5057edba77781f.
+
 ## Future entries
 Record [revision date], [changed files], [reason], [evidence reference], [approver], [effective date] and [rollback reference]. Keep actual transaction records outside this repository.
