@@ -20,5 +20,11 @@
 - Evidence: live repository comparison with Travel Alerts.ke and source-access preflight; direct-retrieval failures recorded in SOURCES.md. Owner requested update following Phase 1 recommendation; scope limited to documentation. No commercial activation, shared repository update, customer records or Crosswalk synchronization.
 - Rollback baseline: 6af9ee2d19b865d6eb8b8cc3d97bb0dec5ec1af2. Actual validation results to be reported after commit. Live effective date remains [PLACEHOLDER: Owner-approved effective date].
 
+## 2026-12-12 — Phase 2 commercial specialization
+- Added eight research and commercial decision-support documents/schemas in intelligence, procurement, sales, strategy and finance.
+- Updated MASTER_GUIDE.md section 10, START.md, README.md, this changelog and REPOSITORY_TEST_REPORT.md only; existing operating policies, billing masters and commercial placeholders remain unchanged.
+- Owner requested completion of the update after Phase 1. Scope is documentation, registry routing and verified private mirror synchronization, not operational activation, transactions or paid activity.
+- Rollback baseline: 7384e40f29699362b43ad84f2270d55a33889db9. Live effective date remains [PLACEHOLDER: Owner-approved effective date].
+
 ## Future entries
 Record [revision date], [changed files], [reason], [evidence reference], [approver], [effective date] and [rollback reference]. Keep actual transaction records outside this repository.

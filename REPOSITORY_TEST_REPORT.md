@@ -19,3 +19,9 @@ Date: 2026-12-12. Scope: Phase 1 research documentation. Baseline commit: 6af9ee
 | Crosswalk fallback | Separate approved current snapshot and readback | Not run |
 
 Post-execution evidence belongs in the owner-facing completion report and a later authorized test-record revision; do not mark pending checks passed without actual results. Rollback via a new reviewed revert commit (not force-push) if approved; preserve prior baseline and stop on critical failure. No live trading, customer data, paid research or automatic tasks authorized.
+
+## Phase 1 completed evidence — 2026-12-12
+Commit 7384e40f29699362b43ad84f2270d55a33889db9: verified main, private visibility, 8 additions, 3 routing changes, 22 identical baseline blobs, 0 removals, staged file SHA and length verification, relative links and 20-column blank research-log schema. This supersedes the Phase 1 drafting-time pending static checks above. Independent agent behavior and live commercial research were not certified.
+
+## Phase 2 preflight — 2026-12-12
+Confirmed private repo, authenticated admin/push metadata, exact Phase 1 main, private owned Bridge workspaces and availability of guarded Git ref updates/versioned Crosswalk writes. Rechecked the 12 registry URLs: five returned page text, seven direct retrieval failures; no SKU prices or statutory conclusions established. Phase 2 acceptance: eight additions, five named governance/test edits, no other changes, no deletions, both CSV schemas blank, relative links resolve, staged readback, guarded main update and private mirror verification. Static commit/mirror results to be reported against actual execution evidence. Independent agent test remains unverified until a separate agent provides actual retrieval and application evidence. No commercial release.

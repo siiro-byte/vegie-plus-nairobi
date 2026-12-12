@@ -1,0 +1,6 @@
+# Market validation and business model tests
+Status: planning method; not proof of active B2B/B2C divisions or authorization to operate. Follow [master guide](../MASTER_GUIDE.md).
+
+State the decision and target segment, customer problem, proposed value, alternatives, geographic scope, fulfilment capacity, key assumptions and evidence. Separate household convenience/retention from institutional purchasing, documentation and credit needs. Assess candidate services or subscriptions against actual costs, demand and feasibility; no invented volumes or targets.
+
+Design the smallest reversible test: hypothesis, existing evidence, method, required resources/cost, permitted data, measurable outcome, success/failure rule [PLACEHOLDER: owner-approved criteria], risk, stopping condition and decision options. Prefer observed behavior and direct evidence over expressions of interest. Desktop research may identify gaps; interviews, surveys, outreach, offers, payments, purchases and live trials require specific approval. No paid tools by default. Record dated result, limitations and recommendation; do not mark proposal validated without evidence. Use [unit economics](../finance/UNIT_ECONOMICS.md) and [decision register](DECISION_REGISTER.csv) in approved storage. Keep private data outside Git.

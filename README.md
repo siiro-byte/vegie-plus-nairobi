@@ -37,6 +37,12 @@ Read [MASTER_GUIDE.md](MASTER_GUIDE.md) for the business mandate, commercial int
 - [intelligence/RESEARCH_LOG.csv](intelligence/RESEARCH_LOG.csv) — blank non-sensitive findings schema; not a transaction database.
 - [REPOSITORY_TEST_REPORT.md](REPOSITORY_TEST_REPORT.md) — validation scope and evidence gaps.
 
+## Commercial specializations
+- [Market intelligence](intelligence/MARKET_INTELLIGENCE.md), [competitive intelligence](intelligence/COMPETITIVE_INTELLIGENCE.md) and [supply-chain risk](intelligence/SUPPLY_CHAIN_RISK.md).
+- [Supplier sourcing](procurement/SOURCING_POLICY.md) and [opportunity discovery](sales/OPPORTUNITY_DISCOVERY.md).
+- [Market validation](strategy/MARKET_VALIDATION.md), [unit economics](finance/UNIT_ECONOMICS.md), and [blank decision register](strategy/DECISION_REGISTER.csv).
+These are decision-support methods only. No live commercial, procurement, credit or tax approval is implied.
+
 ## Placeholder register
 Replace descriptive bracketed placeholders only with verified evidence and owner approval. Never interpret an unknown price, cost, tax, fee or allowance as zero. Use kg, g, bunch or pack consistently; never convert packs or bunches to weight without verified net content.
 

@@ -1,0 +1,8 @@
+# Produce market intelligence
+Status: research method only; no live commercial terms approved. Follow [master guide](../MASTER_GUIDE.md), [research procedure](../VEGIEPLUS_RESEARCH.md) and [source registry](../SOURCES.md).
+
+## Coverage and method
+For a broad briefing separately examine Nairobi retail and wholesale prices, supply/availability and grade, crop seasonality, household and institutional demand indicators, competing services and relevant input/logistics costs. Targeted assignments stay within scope. Inspect direct original sources; compare current observations with dated comparable history, retaining units, channel, location, grade, pack/net weight, currency and regular versus promotional prices. Use the existing benchmark and rate card schemas; never equate a wholesale quote with a retail price or infer pack weight. Treat reported scarcity, forecasts and buyer interest as leads until supported; a single observation does not establish a trend. Identify changes, potential causes and competing explanations; state coverage limitations.
+
+## Output and action
+Record finding, source, observation/check dates, comparable prior observation, absolute and percentage change where valid, confidence, implications for availability/cost/demand, proposed action and approval prerequisites. Use percent change only with a known nonzero comparable baseline. Label assumptions and scenarios. Review profitability using [pricing policy](../pricing/PRICING_POLICY.md) and [margin model](../pricing/MARGIN_AND_SHRINKAGE.md); no automatic price change, stock purchase or customer commitment. Use [research log](RESEARCH_LOG.csv) as a blank schema in approved storage. No personal or negotiated supplier data in Git.
