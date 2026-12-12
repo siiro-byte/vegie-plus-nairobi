@@ -54,5 +54,11 @@
 - Evidence: exact GitHub/Bridge read-back of rules and routing changes at commits e355f65b126c9c8f5e8fd3f50f51e103e63ab256, 8821ada692d9519848c637d680fa0b8bea827b1a, b0e8ce7c63acbed9f24a96ce2f016a3f65002b8b and a604eee31bfa1aa8bf9eec7ff96aa613bb3f2ae5. Gemini's own retrieval/access remains untested; documentation does not grant access. No new source or commercial verification claimed.
 - Rollback baseline: 0a40c1577c49a84e51668f07d1c800c32c38a120; revert the five scoped GitHub changes and restore prior Bridge versions (GEMINI_RESEARCH_RULES.md v1, GEMINI.md v1, VEGIEPLUS_RESEARCH.md v1, START.md v2, CHANGELOG.md v4). Live commercial effective date remains [PLACEHOLDER: Owner-approved effective date].
 
+## 2026-12-13 — Tender authenticity and unadvertised-demand checks
+- Owner-requested documentation-only change: added a tender authenticity and unadvertised-demand section to sales/OPPORTUNITY_DISCOVERY.md; added authenticity-first steps and an authenticity status output to skills/tender-intelligence/SKILL.md; updated this changelog. No other files changed.
+- Evidence: public agency fraud notices (KURA, KeRRA, KeNHA, KRA) reviewed by web search on 2026-12-13. Method only; no live tender verified and no portal access tested. e-GP and PPIP coverage varies by entity and must be checked per tender.
+- No bids, payments, outreach or commercial approvals authorized. The vegieplusbilling Crosswalk mirror is not updated by this change; synchronization remains pending. Live effective date remains [PLACEHOLDER: Owner-approved effective date].
+- Rollback baseline: 52c8f736f89b37fa1084adf0a75be9797819d480.
+
 ## Future entries
 Record [revision date], [changed files], [reason], [evidence reference], [approver], [effective date] and [rollback reference]. Keep actual transaction records outside this repository.
