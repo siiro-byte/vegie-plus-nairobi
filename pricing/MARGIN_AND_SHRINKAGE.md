@@ -17,7 +17,7 @@ Normalize procurement cost to a comparable pre-shrinkage sale unit. Expected sal
 Expected unit contribution cost C = yield-adjusted procurement + packaging + handling + net delivery allocation + credit reserve + other attributable cost.
 Contribution margin = (net selling price P − C) / P, for P > 0.
 Minimum net selling price = C / (1 − m). Convert to displayed price using confirmed tax treatment, then apply approved rounding without breaching margin.
-For Staples, price below comparable benchmark by [approved discount]; for Specialty, use [approved tolerance or premium]. If no approved price meets both constraints, hold and escalate.
+For Staples, price below the qualified independent regular-price median by [approved discount]; for Specialty, use [approved tolerance or premium]. Apply [price gauge](PRICE_GAUGING.md) using verified weights, independent market evidence, approved rounding and margin controls. If no price meets both constraints or equivalent pack weight parity, hold and escalate. Preserve full paid net weight; shrinkage is a procurement cost allowance, not a reduced sale weight.
 
 ## Reconciliation
 Track actual receiving weight, saleable weight, discarded weight, returns, replacement costs and approved credits separately. Compare actual vs expected yield and margins at [review cadence]. Revise allowances only with evidence and approval. Do not use shrinkage as a reason to underdeliver paid weight. Record allocations consistently and reconcile credit reserves against actual issued credits.

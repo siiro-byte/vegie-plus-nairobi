@@ -12,7 +12,8 @@ Read [MASTER_GUIDE.md](MASTER_GUIDE.md) for the business mandate, commercial int
 - [brand/BRAND_GUIDE.md](brand/BRAND_GUIDE.md) — identity, positioning and tone.
 - [brand/CUSTOMER_COMMUNICATION.md](brand/CUSTOMER_COMMUNICATION.md) — service language and communication rules.
 - [pricing/PRICING_POLICY.md](pricing/PRICING_POLICY.md) — two-tier pricing and approvals.
-- [pricing/ZUCCHINI_BENCHMARK.csv](pricing/ZUCCHINI_BENCHMARK.csv) — evidence capture for regular comparable retail prices.
+- [pricing/ZUCCHINI_BENCHMARK.csv](pricing/ZUCCHINI_BENCHMARK.csv) — preserved source-specific evidence, not a mandatory benchmark.
+- [pricing/PRICE_GAUGING.md](pricing/PRICE_GAUGING.md), [tools/price_gauge.py](tools/price_gauge.py) and [market price log](pricing/MARKET_PRICE_LOG.csv) — tested offline price/weight calculator and independent regular-price methodology; no automatic execution.
 - [pricing/RATE_CARD.csv](pricing/RATE_CARD.csv) — blank internal rate-card schema.
 - [pricing/MARGIN_AND_SHRINKAGE.md](pricing/MARGIN_AND_SHRINKAGE.md) — cost, yield, credits and margin model.
 - [operations/DELIVERY_ZONES.md](operations/DELIVERY_ZONES.md) — proposed coverage and unconfirmed terms.
@@ -49,7 +50,7 @@ Replace descriptive bracketed placeholders only with verified evidence and owner
 Before live use, confirm:
 - Legal trading identity, registration, tax treatment, county and applicable food and scale requirements, validity, fees, official references and evidence.
 - Owner, authorized roles, supplier standards, contacts, complaint handling and approval limits.
-- Comparable Zucchini regular prices, evidence date, SKU grades and units, acquisition cost, shrinkage, credit reserves, margin floors, approved retail rates, review cadence.
+- Comparable verified regular prices from at least three independent seller groups, evidence dates, SKU grades and verified net weights, acquisition cost, shrinkage, credit reserves, approved margin/rounding/freshness parameters, approved retail rates and review cadence.
 - Actual zone boundaries, rider and customer fees, minima, free delivery thresholds, cut-offs and delivery windows.
 - Payment terms, document numbering, tax/electronic invoicing requirements, approved payment channels, credit handling and dispatch capacity.
 

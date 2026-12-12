@@ -9,7 +9,7 @@ All items pending until evidence is recorded and owner approval is explicit. Thi
 - [ ] Weighing equipment accuracy and applicable scale verification documented.
 - [ ] Packaging, handling, labelling, storage, traceability and incident response procedures approved.
 ## Commercial and billing
-- [ ] Verified Zucchini regular-price benchmark with unit comparability and observation dates.
+- [ ] Qualified independent regular-price median from at least three comparable verified seller groups, verified net weights and observation dates; price-gauge output and approved cost/rounding/freshness parameters reviewed. Non-weighted items require separate exact-unit comparison.
 - [ ] Tier classifications, costs, shrinkage, credit reserve and margin floors approved.
 - [ ] Rate card approved and effective/review dates set.
 - [ ] Delivery coverage, rider fees, customer fees, minima, thresholds, cut-offs and windows approved.

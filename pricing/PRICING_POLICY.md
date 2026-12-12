@@ -1,17 +1,17 @@
 # Pricing policy
-Status: framework only; activation requires owner approval.
+Status: framework and owner-approved independent calculation method; live rates require owner approval.
 
 ## Two tiers
-- Everyday Staples: set a regular selling price below the verified equivalent Zucchini regular retail price, by [approved staple discount]. Aim for volume and competitive value without violating the approved margin floor.
-- Specialty: price close to or above the verified equivalent Zucchini regular retail price, using [approved close-price tolerance] or [approved premium] and documented differentiation (grade, freshness, handling or availability). A small price below benchmark is permissible only within the approved tolerance and margin floor.
-- Assign every SKU one tier with [approved tier assignment]. Do not apply a single blanket percentage to all produce.
+- Everyday Staples: set a regular selling price below the qualified independent median of comparable verified regular market prices, by [approved staple discount]. Aim for volume and competitive value without violating the approved margin floor.
+- Specialty: price close to or above that median using [approved close-price tolerance] or [approved premium] and documented differentiation (grade, freshness, handling or availability). A small price below benchmark is permissible only within approved tolerance and margin floor.
+- Assign every SKU one tier with [approved tier assignment]. Do not apply a blanket percentage to all produce.
 
-## Benchmark rules
-Use ZUCCHINI_BENCHMARK.csv. Record source URL or evidence reference, branch/channel, observation date, regular vs promotion status, currency, grade, product, unit and net pack size. Compare regular prices for like-for-like products. Do not rely on promotional prices as the regular benchmark. Compare per equivalent unit; kg and g conversions are allowed for verified weights only. Keep bunch and pack as sold unless verified net contents support comparison. If comparable evidence is missing or stale under [approved freshness window], mark pending and do not quote a benchmark-based rate.
- 
+## Benchmark and weight rules
+Apply [PRICE_GAUGING.md](PRICE_GAUGING.md), [MARKET_PRICE_LOG.csv](MARKET_PRICE_LOG.csv) and [price gauge calculator](../tools/price_gauge.py). Use the median of at least three independent comparable verified regular-price seller groups, with 1–2 provisional and zero unavailable. Zucchini is one candidate reference, not mandatory or preferential; retain ZUCCHINI_BENCHMARK.csv unchanged for source-specific evidence/history. Match product/variety, grade, market, channel, currency, date, availability, net weight, net tax basis and item-only prices. Exclude promotional, clearance, loyalty, coupon, unknown-identity, stale, unverified and noncomparable prices. Normalize kg/g using verified net weights; do not assume pack/bunch/punnet/stem weights. Keep non-weighted items as sold for separately reviewed like-for-like exact-unit comparisons; do not infer a mass benchmark. If qualified evidence is missing, mark pending and hold benchmark-based price proposals. No seller is inherently qualified solely by reputation or size.
+
 ## Price decision
-Calculate expected cost and margin per MARGIN_AND_SHRINKAGE.md. Apply tier price target, rounding rule [approved rounding rule], margin floor [approved tier margin floor], and approval reference. If target and floor conflict, change sourcing or pack configuration, escalate or hold the item; do not silently change tier or sell at an unapproved loss.
-Record approved rates in RATE_CARD.csv with effective date, evidence and review date. Separate delivery charges and applicable tax treatment; use verified tax rules only. Institutional discounts, volume terms and credit terms require separate approval. No live prices are prefilled.
+Calculate expected cost and margin per [MARGIN_AND_SHRINKAGE.md](MARGIN_AND_SHRINKAGE.md). Apply tier price target, [approved rounding increment/mode], [approved rounding tolerance per kg], [approved tier margin floor], [approved market/cost freshness windows] and approval references. Keep equivalent price per kg at par across weights within approved rounding tolerance; never reduce paid net weight to protect margin. If tier target and margin floor or weight parity conflict, change sourcing or pack configuration, escalate or hold the item; do not silently change tier or sell at an unapproved loss. The calculator returns candidates or holds only, not approval.
+Record only separately approved rates in RATE_CARD.csv with effective date, evidence and review date. Separate delivery charges and applicable tax treatment; use verified tax rules only. Institutional discounts, volume and credit terms require separate approval. No live prices are prefilled.
 
-## Review
-Owner: [pricing approver]; review cadence: [review interval]; exception authority: [approved authority]. Recheck when procurement, benchmark, yield or delivery allocation materially changes. Preserve approved versions and evidence in secure storage.
+## Review and triggers
+Owner: [pricing approver]; review cadence: [review interval]; exception authority: [approved authority]. On requested market-price research, new product/pack/weight, quotation or rate-card preparation/review, evidence expiry, or material procurement, yield, seasonality, benchmark, handling or delivery cost changes, run the price gauge if evidence and runtime are available. Otherwise report the hold. Preserve approved versions and evidence in secure storage. This is workflow routing, not automatic scheduled monitoring, repricing or a live quotation integration.
