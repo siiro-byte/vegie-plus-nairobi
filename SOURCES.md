@@ -120,3 +120,23 @@ Public search-index evidence checked 2026-12-13 EAT; direct document/version, lo
 | Controller of Budget | https://cob.go.ke/publications/ | County/national budget implementation and actual expenditure evidence |
 
 Additional candidate sources: exact current ASAL and Regional Development authority website (previously proposed https://www.asalrd.go.ke/; access and current jurisdiction pending); regional development authorities; official county CIDPs, ADPs, budget/procurement plans and progress reports; implementing agencies and development-partner procurement registers; existing PPIP/e-GP routes. Verify actual documents, policy designation at appropriate local unit, funding source and stage. ASAL status and Equalisation Fund designation are not interchangeable. Do not assume that agricultural/education/commercial projects are financed by the Equalisation Fund. No live buyer, crop volume, disbursement, expenditure or project implementation validated by this registry.
+
+## Digital demand, product keywords and supply gaps (2026-12-13)
+Public search-index evidence retrieved 2026-12-13 EAT; these are discovery entries, not measured demand or live availability. Preserve previous source statuses. Check actual access and cost before each use.
+
+| Source | URL | Research use / limitation |
+|---|---|---|
+| Google Trends Explore | https://trends.google.com/trends/explore | Relative query/topic interest; Kenya/Nairobi only as available; no absolute search volume |
+| Google Trends methodology | https://support.google.com/trends/answer/4365533?hl=en-uk | Normalization, sampling and limitations |
+| Google Trends related searches | https://support.google.com/trends/answer/4355000 | Related queries/topics; not product orders |
+| Google Keyword Planner help | https://support.google.com/google-ads/answer/7337243?hl=en-1 | Keyword ideas and estimated historical volume; actual account access/cost pending |
+| TikTok Creator Search Insights | https://newsroom.tiktok.com/creator-search-insights?lang=en | Search topic/content-gap signals; regional/account feature access pending |
+| Uber Eats public produce listing | https://www.ubereats.com/ke/store/city-grocery/mep0zfCAWp-2kKegocaNkA | Merchant catalogue lead; stock and exact delivery coverage not verified |
+| Bolt Kenya groceries | https://bolt.eu/en-ke/food/groceries/ | Service description; product and area eligibility separate |
+| Bolt Nairobi grocery stores | https://new-food.bolt.eu/en/320-nairobi/screens/id/120001/hc/3327-all-grocery-stores | Public merchant listings; location-specific prices/availability pending |
+| Glovo Kenya grocery merchant service | https://sell.glovoapp.com/ke/en/services/grocery-stores/ | Grocery service confirmed by provider; public product catalogue/live data access pending |
+| Blink | https://blinkhub.co.ke/ | Emerging grocery service lead; app availability, coverage and stock pending |
+| Taimba | https://taimba.co.ke/faq-2/ | B2B produce sourcing/fulfilment lead; verify current terms, actual supply and volumes |
+| KALRO digital agriculture platform | https://keep.kalro.org/ | Market information/KAMIS discovery; actual underlying observations require verification |
+
+Additional candidates: public Facebook, Instagram, X, Reddit and TikTok searches/reviews; direct retailer sites; existing KAMIS, supplier and market sources. Treat social reports as qualitative leads; no invented search counts, internal platform data, private groups or customer orders. Only authorized public/no-cost access; no scraping, account changes, payments, outreach, orders or recurring monitoring. Differentiate listed, out-of-stock, unlisted, undeliverable, merchant closed and inaccessible. Record exact query, metric definition, period, geographic scope and denominator; no cross-platform metric conflation.

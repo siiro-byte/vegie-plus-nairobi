@@ -45,3 +45,9 @@ Existing [distribution intelligence](skills/distribution-intelligence/SKILL.md) 
 ## Regional development and emerging-market methods
 - [Government project intelligence](skills/government-project-intelligence/SKILL.md) — verify policies, geographic designations, funding mechanisms and project stages.
 - [Emerging market intelligence](skills/emerging-market-intelligence/SKILL.md) — evaluate new sourcing, institutional sales and distribution opportunities with verified evidence and commercial feasibility. Use [regional framework](intelligence/REGIONAL_DEVELOPMENT.md) and [blank project log](intelligence/DEVELOPMENT_PROJECT_LOG.csv). Portable research methods, not live monitoring or approval to expand.
+
+## Digital demand, supply-gap and delivery platform methods
+- [Digital demand intelligence](skills/digital-demand-intelligence/SKILL.md) — product keyword and social/search signal research.
+- [Supply-gap intelligence](skills/supply-gap-intelligence/SKILL.md) — qualify shortages, unmet demand and quality/service hypotheses.
+- [Delivery platform intelligence](skills/delivery-platform-intelligence/SKILL.md) — compare marketplace catalogue, availability and service-area evidence.
+Use [gap framework](intelligence/DEMAND_SUPPLY_GAPS.md), [keyword registry](intelligence/PRODUCT_KEYWORD_REGISTRY.csv), [digital demand log](intelligence/DIGITAL_DEMAND_LOG.csv) and [supply gap log](intelligence/SUPPLY_GAP_LOG.csv). Portable research instructions, not live platform integrations or monitoring.
