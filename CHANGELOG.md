@@ -43,5 +43,10 @@
 - Evidence: owner approval in this conversation; schema and rules commits eab27c87d9c0ceaa05b9b2306c1484f77605dc40 and 41cbaa8126a0de51dc3c1d2d51d2e4abe3bac96b. Verify mirror contents and preserved research log after writes.
 - Rollback: revert the three scoped GitHub changes and restore prior Crosswalk versions (market intelligence v1, changelog v2; the price-risk file did not previously exist). Live commercial effective date remains [PLACEHOLDER: Owner-approved effective date].
 
+## 2026-12-12 — Source registry price and forward-risk mapping
+- Scope: owner-requested documentation update to SOURCES.md and CHANGELOG.md in GitHub and vegieplusbilling mirror. Map all 17 registered sources to current price tracking and 1-2/3-6 month supply/cost signals; preserve original access statuses and limitations, record manual checks/live-data gaps and zero-paid-API constraint. Restore the five existing GitHub source entries missing from the mirror.
+- Non-live framework only; no prices, sample observations, confirmed forecasts, compliance determinations, billing/customer records, templates or external configurations changed. The requested RESEARCH_LOG.csv replacement was withheld because its general research schema is required by existing guides and the exact requested 17-field header is already in PRICE_RISK_LOG.csv. Both CSV schemas remain unchanged and header-only; no illustrative rows stored.
+- Evidence: source mapping commit 3047f6065d15fed7c9d9c441dffcedb2fe8eb960; historical baseline requested by owner e884eb31632d7b80a05aaf69c7db59438711ca8f (research log at that ref retrieved); actual immediate pre-update commit 7e62a368f51bfa9f282f8c01dc2789d2f79ea33b from preceding scoped update. Rollback: revert scoped GitHub changes; restore Crosswalk SOURCES.md v1 and CHANGELOG.md v3. Live commercial effective date remains [PLACEHOLDER: Owner-approved effective date].
+
 ## Future entries
 Record [revision date], [changed files], [reason], [evidence reference], [approver], [effective date] and [rollback reference]. Keep actual transaction records outside this repository.
