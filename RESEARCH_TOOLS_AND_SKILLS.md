@@ -34,3 +34,6 @@ Use the relevant portable skill below after canonical research routing; do not d
 ## Supplier economic and forecasting methods
 - [Supplier-led economic intelligence](skills/economic-intelligence/SKILL.md) — monitor large supplier production, input costs, trade, freight and financing.
 - [Price forecasting](skills/price-forecasting/SKILL.md) — supplier-level scenarios, baseline comparison and backtesting. These are portable instructions, not a deployed forecasting engine.
+
+## Logistics and market geography methods
+Existing [distribution intelligence](skills/distribution-intelligence/SKILL.md) and [residential market intelligence](skills/residential-market-intelligence/SKILL.md) route to [logistics framework](intelligence/LOGISTICS_INTELLIGENCE.md), [market geography](intelligence/MARKET_GEOGRAPHY.md) and three header-only delivery research schemas. Research methods, not deployed routing/courier integrations.

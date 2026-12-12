@@ -10,3 +10,6 @@ Use public area-level housing, retail and demand evidence; compare candidate del
 
 ## Output
 Area-level evidence and hypotheses, service feasibility, proposed reversible validation test requiring approval. Include direct sources, observation/check dates in EAT, evidence status, commercial impact and approval requirements. Keep confidential records outside Git. No paid or recurring activity without approval.
+
+## Online ordering geography
+Apply [market geography](../../intelligence/MARKET_GEOGRAPHY.md), [coverage log](../../intelligence/DELIVERY_COVERAGE_LOG.csv) and [logistics intelligence](../../intelligence/LOGISTICS_INTELLIGENCE.md). Verify online grocer/marketplace branches, dispatch hubs, coverage, fees, minimums and ETA separately. Use equivalent public landmark tests; unknown is not unserved. Combine footprint with independent area-level demand evidence and route economics. No inferred volume or market size. Identify opportunities, gaps and reversible tests for approval; no private addresses, bookings, outreach or paid activity.

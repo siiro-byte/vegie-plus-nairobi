@@ -69,3 +69,20 @@ Search-index leads identified on 2026-12-13 EAT; exact dataset coverage, histori
 | Kenya Trade Portal / official directory | https://www.kenyatradeportal.go.ke/buy-from-kenya/suppliers/p/field_county_value/All/field_products_ref_target_id/24410/destination/faq/page/32/order/field_county/sort/faq | Candidate horticultural suppliers | Discover major suppliers then verify company-level information; no size, stock or quote inferred |
 
 Prioritize direct public announcements, reports, rate cards and verified production/input evidence from large growers, distributors, importers, exporters and flower suppliers. Monitor fertilizer and seed via applicable official Ministry/NCPB notices and supplier evidence; validate exact notices, scope and applicability before use. Consumer CPI is secondary context. No new data feed or model validation established.
+
+## Logistics and online-order geography sources (2026-12-13)
+Search-index evidence checked 2026-12-13 EAT; direct access and live quotes/coverage remain pending. Preserve earlier source statuses. Candidate references are not verified rates, dispatch hubs, licensing or demand data.
+
+| Source | URL | Research use |
+|---|---|---|
+| Dropoint | https://dropoint.co.ke/pricing | Published rate leads, vehicle/service classes; verify total quote |
+| BodaX | https://www.bodax.org/pricing | Advertised rates and calculator; verify package limits and terms |
+| TumaBoda | https://tumaboda.co.ke/delivery-cost-calculator | Route/package estimate; verify actual free access and total |
+| TumaBoda | https://tumaboda.africa/pricing | Business pricing terms; no inferred volume discount |
+| TomTom | https://www.tomtom.com/traffic-index/city/nairobi/ | Historical city congestion; not current route or motorcycle ETA |
+| EPRA | https://www.epra.go.ke/EPRA%20Pump%20Prices | Dated fuel notices; no assumed fare pass-through |
+| Zucchini | https://zucchini.co.ke/pages/about-zucchini | Branch footprint and stated delivery conditions; dispatch unconfirmed |
+| City Grocery | https://citygrocery.co.ke/delivery-zones/ | Published area-based coverage and fees; verify current eligibility |
+| Uber Eats / marketplace | https://www.ubereats.com/ke/store/naivas-foodmarket-greenspan-mall/UtIW4W4_Xym2JkRQNUnL4g?undefined=undefinedx | Merchant listing lead; not confirmed dispatch or location-specific fee |
+
+Further candidates: Uber Courier, Bolt, Glovo, Nairobi Fulfilment Centre, Greenspoon, Carrefour, Naivas, Quickmart; official KURA, KeNHA, county road notices, meteorological notices, CA licensing records and public routing tools. Verify exact first-party pages, current availability, applicable dates and mode before use. Distinguish public rates, estimates, actual quotations, actual times, historic traffic and inferred demand. No paid APIs, bookings, access bypass or outreach.

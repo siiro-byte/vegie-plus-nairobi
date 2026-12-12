@@ -70,5 +70,10 @@
 - Prioritize large commercial growers, aggregators, distributors, importers, exporters and flower suppliers; consumers are secondary. Introduce 30/60/90-day and six-month conditional scenarios, supplier cost exposure and out-of-sample validation requirements. New source leads indexed 2026-12-13; no live dataset or numerical forecast validated.
 - Preserve general research and price-risk schemas, pricing/compliance/billing masters and operational approvals. No paid calls, outreach, model deployment, recurring research, actual price records or automatic repricing authorized. Private mirror catch-up authorized; verify separately before claiming synchronization. Rollback baseline: f5e4d886761d603b22b494cb4a5316cbd105ad63.
 
+## 2026-12-13 — Logistics, delivery pricing and market geography
+- Owner-approved five new research files: intelligence/LOGISTICS_INTELLIGENCE.md, intelligence/MARKET_GEOGRAPHY.md, intelligence/DELIVERY_RATE_LOG.csv, intelligence/TRAFFIC_IMPACT_LOG.csv, intelligence/DELIVERY_COVERAGE_LOG.csv. Extend distribution and residential market skills, SOURCES.md, VEGIEPLUS_RESEARCH.md, RESEARCH_TOOLS_AND_SKILLS.md and changelog only.
+- Matched courier quotes, timing, traffic, cost and customer fee comparisons; map verified locations and coverage of online ordering companies to identify candidate markets. Public source leads checked; live quotes, routes, demand volumes and profitability not validated.
+- Preserve existing delivery and pricing policies, schemas, billing/compliance records and approvals. No paid services, bookings, outreach, recurring research or commercial activation. Private mirror updates authorized; verify separately. Rollback baseline: dd8a974dea838624ae64cd89705299d82e075155.
+
 ## Future entries
 Record [revision date], [changed files], [reason], [evidence reference], [approver], [effective date] and [rollback reference]. Keep actual transaction records outside this repository.

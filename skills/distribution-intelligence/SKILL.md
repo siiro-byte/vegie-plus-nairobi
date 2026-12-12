@@ -10,3 +10,6 @@ Compare public road/traffic evidence, approved coverage, order consolidation and
 
 ## Output
 Candidate route/zone, assumptions, costs if verified, operational risks and approval prerequisites; no promised windows or fees. Include direct sources, observation/check dates in EAT, evidence status, commercial impact and approval requirements. Keep confidential records outside Git. No paid or recurring activity without approval.
+
+## Delivery rate and traffic comparisons
+Apply [logistics intelligence](../../intelligence/LOGISTICS_INTELLIGENCE.md), [rate log](../../intelligence/DELIVERY_RATE_LOG.csv), [traffic log](../../intelligence/TRAFFIC_IMPACT_LOG.csv) and [unit economics](../../finance/UNIT_ECONOMICS.md). Match route, vehicle, parcel and service; compare peak/off-peak quotes and ETA with actual time where evidenced. Distinguish starting rate, estimate, quote, customer fee and actual cost. Control confounders, record source/date/validity; do not infer surge causation. Assess waiting, returns, shared routes and contribution per order/route/hour. No assumed zero costs, promises, bookings, paid APIs or recurring monitoring.
