@@ -30,5 +30,11 @@
 - Added ten portable task skills and intelligence/REPOSITORY_REGISTRY.md; extended RESEARCH_TOOLS_AND_SKILLS.md routing and SOURCES.md with five indexed source references. No duplicate research guide, source registry or evidence schema created.
 - Owner requested update; documentation and private handoff only. No software installation, recurring research, paid activity or operational approval. Source-index checks are not verified current data. Rollback baseline: edd3c4a89ed2777889450bcbc1a4bb5f72a4ed7e.
 
+## 2026-12-12 — Gemini retrieval scope and access challenges
+- Changed files limited to `GEMINI_RESEARCH_RULES.md` and `CHANGELOG.md`; no other files modified or deleted.
+- Reason: document subpage targeting, JS/access-challenge cross-checking without retry loops or bypassing protections, and scoped retrieval requests for Gemini.
+- Approval/scope: owner-authorized documentation-only update; no live commercial release, external outreach, paid calls, or automatic research authorized. Pricing, compliance and billing masters, customer/transaction data, and operational approvals remain untouched.
+- Prior commit baseline preserved for rollback: `87fe66babda97f80559d4d4efe612a616318bb11`. Corresponding private Crosswalk mirror update is authorized; verification is recorded separately after commit.
+
 ## Future entries
 Record [revision date], [changed files], [reason], [evidence reference], [approver], [effective date] and [rollback reference]. Keep actual transaction records outside this repository.
