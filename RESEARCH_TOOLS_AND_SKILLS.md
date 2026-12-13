@@ -59,3 +59,8 @@ Use [gap framework](intelligence/DEMAND_SUPPLY_GAPS.md), [keyword registry](inte
 - [Prospect qualification](skills/prospect-qualification/SKILL.md) — evidence-backed buying intent, organizational contact, fit and qualitative priority.
 - [Sales response intelligence](skills/sales-response-intelligence/SKILL.md) — authorized mailbox outcome review, human vs automated replies, delivery failures, referral/interest and cohort analysis.
 Use [prospect framework](intelligence/PROSPECT_INTELLIGENCE.md), [qualification log](sales/PROSPECT_QUALIFICATION.csv) and [response log](sales/RESPONSE_TRACKING.csv). On-demand instructions only; no CRM deployment, email tracking, paid calls or automatic follow-ups.
+
+## Farm sourcing and supplier reliability methods
+- [Farm sourcing](skills/farm-sourcing/SKILL.md) — grower/cooperative/aggregator discovery, applicable registration and harvest/availability evidence.
+- [Supplier reliability](skills/supplier-reliability/SKILL.md) — daily/weekly delivery, accepted net quantities, quality, cost, traceability and observed performance.
+Use [farm framework](intelligence/FARM_SOURCING.md), [farmer registry](procurement/FARMER_REGISTRY.csv), [harvest log](procurement/HARVEST_AVAILABILITY.csv) and [performance log](procurement/SUPPLIER_PERFORMANCE.csv). Portable research methods, not supplier onboarding, automatic purchasing or monitoring.

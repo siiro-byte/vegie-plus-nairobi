@@ -10,3 +10,6 @@ Identify public supplier/market evidence, location, product grades, availability
 
 ## Output
 Candidate comparison, evidence gaps, risk and next verification step; no purchase or contact without approval. Include direct sources, observation/check dates in EAT, evidence status, commercial impact and approval requirements. Keep confidential records outside Git. No paid or recurring activity without approval.
+
+## Farm and recurring delivery routing
+Use [farm sourcing](../farm-sourcing/SKILL.md), [supplier reliability](../supplier-reliability/SKILL.md) and [farm framework](../../intelligence/FARM_SOURCING.md) for registered grower/cooperative discovery, daily/weekly supply planning, sourcing alternatives, crop availability and requested performance reviews. Verify supplier role, registration, actual availability, delivery to destination, landed costs, quality/traceability and backup separately; no inference of reliability from registration or catalogue. Trial and recurring orders need owner approval. No paid registry queries, supplier contact or ongoing monitoring without approval.
