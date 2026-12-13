@@ -162,3 +162,21 @@ Use these candidate entry points and existing AFA, FPEAK, Kenya Trade Portal, KA
 | Taimba | https://taimba.co.ke/for-retailers/ | Aggregator lead; verify farm origin, capacity, quote and delivery terms |
 
 Other leads: prior government directory listings and relevant grower associations, direct farm sites and official public organizational pages. Independently verify current registration, applicable permits, crop availability, net weight, quality/traceability and delivery capability; neither a directory nor advertised daily/weekly delivery proves reliable performance. Recheck actual availability before orders and evaluate owner-approved trials separately. No paid searches, contact, scraping, purchase or recurring monitoring authorized. Store actual supplier identity/negotiated details only in approved secure storage; repository holds methods and empty schemas. See [farm sourcing](intelligence/FARM_SOURCING.md).
+
+## Aquaculture, fish registration and cold-chain sources (2026-12-13 EAT)
+Official search-index evidence retrieved on 2026-12-13 EAT for KeFS functions/licensing/quality assurance and Kenya Law's 2024 fish safety regulations. These are research entry points, not confirmation of a particular licence, compliance, applicable limit or registration. Verify operative instruments, amendments, exact activity, site, route and authority before use.
+
+| Source | URL | Use and limitations |
+|---|---|---|
+| Kenya Fisheries Service licensing | https://kefs.go.ke/licensing | Relevant registration, licensing and inspection procedures; verify exact current applicability and fees |
+| KeFS aquaculture | https://kefs.go.ke/aquaculture | Aquaculture authority and development guidance; verify actual grow-out farm status |
+| KeFS quality assurance and inspection | https://kefs.go.ke/quality-assurance-and-inspection | Fish safety and quality functions; verify approved establishment, handling and applicable limits |
+| KeFS FAQs | https://kefs.go.ke/faqs | Fish movement and aquaculture information; verify specific legal authority and route |
+| KeFS fish laboratories | https://kefs.go.ke/fish-laboratories | Laboratory safety/contaminant information; no supplier-specific test results inferred |
+| Kenya Law — Fisheries Management and Development (Safety and Quality) Regulations, 2024, LN 61 | https://new.kenyalaw.org/akn/ke/act/ln/2024/61/eng%402024-04-19/publication | Relevant legal reference; retrieve current text and verify changes and scope before asserting obligations |
+| County fisheries and public health offices | Relevant official county authority | Verify local trade, movement, premises, processing, vehicle and other applicable requirements; no assumed fee or database access |
+| Victory Farms | https://victoryfarmskenya.com/ | Prior supplier discovery lead; current farm/branch availability, registration and Karen wholesale delivery pending |
+| Kamuthanga Fish Farm | https://kamuthanga-farm.com/ | Prior farm discovery lead; verify species, location, registration and availability |
+| Karungu Fish Farm | https://karungufishfarm.com/ | Prior farm discovery lead; confirm current grow-out species, registration, harvest and delivery |
+
+Prior supplier links carried forward as unverified candidates, not newly authenticated businesses. A hatchery/fingerling list does not establish edible fish supply. Verify identity, current registration/licences, farm origin, species/form, condition, actual harvest/availability, traceability, net mass, cold-chain and approved safety requirements separately. No paid search or outreach; no live data or operational certification established. See [fish sourcing framework](intelligence/FISH_SOURCING.md).

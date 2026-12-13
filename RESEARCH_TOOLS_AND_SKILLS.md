@@ -64,3 +64,8 @@ Use [prospect framework](intelligence/PROSPECT_INTELLIGENCE.md), [qualification 
 - [Farm sourcing](skills/farm-sourcing/SKILL.md) — grower/cooperative/aggregator discovery, applicable registration and harvest/availability evidence.
 - [Supplier reliability](skills/supplier-reliability/SKILL.md) — daily/weekly delivery, accepted net quantities, quality, cost, traceability and observed performance.
 Use [farm framework](intelligence/FARM_SOURCING.md), [farmer registry](procurement/FARMER_REGISTRY.csv), [harvest log](procurement/HARVEST_AVAILABILITY.csv) and [performance log](procurement/SUPPLIER_PERFORMANCE.csv). Portable research methods, not supplier onboarding, automatic purchasing or monitoring.
+
+## Aquaculture and fresh fish sourcing methods
+- [Aquaculture intelligence](skills/aquaculture-intelligence/SKILL.md) — fish farm and distribution discovery, applicable registration, harvest, availability and delivery evidence.
+- [Fish quality control](skills/fish-quality-control/SKILL.md) — cold chain, traceability, segregation, verified net weights and form/yield safeguards.
+Use [fish framework](intelligence/FISH_SOURCING.md), [fish farmer registry](procurement/FISH_FARMER_REGISTRY.csv), [fish availability](procurement/FISH_AVAILABILITY.csv) and [cold chain log](procurement/COLD_CHAIN_LOG.csv). Existing generic price gauge remains unchanged; comparable fish form and verified single-output yield can be represented with existing inputs, subject to separately verified cost/safety controls. No fish-specific runtime test or commercial activation established.
