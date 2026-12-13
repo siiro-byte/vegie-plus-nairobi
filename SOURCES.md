@@ -180,3 +180,26 @@ Official search-index evidence retrieved on 2026-12-13 EAT for KeFS functions/li
 | Karungu Fish Farm | https://karungufishfarm.com/ | Prior farm discovery lead; confirm current grow-out species, registration, harvest and delivery |
 
 Prior supplier links carried forward as unverified candidates, not newly authenticated businesses. A hatchery/fingerling list does not establish edible fish supply. Verify identity, current registration/licences, farm origin, species/form, condition, actual harvest/availability, traceability, net mass, cold-chain and approved safety requirements separately. No paid search or outreach; no live data or operational certification established. See [fish sourcing framework](intelligence/FISH_SOURCING.md).
+
+## National, county and legislative notice sources (13 December 2026 EAT)
+Search-index discovery performed on 2026-12-13 EAT. The links below are discovery entry points (not evidence of current operative rules, charges, complete coverage or direct document retrieval). Keep all prior access statuses; independently check exact current notice, instrument and applicability. The State Department for Devolution directory was indexed but direct retrieval failed on this date; use alternative originating authority sites and Kenya Law where necessary.
+
+| Source / authority | URL | Commercial discovery |
+|---|---|---|
+| Ministry of Agriculture and Livestock Development | https://kilimo.go.ke/publications/ | Agricultural policy, production, programme and regulatory documents |
+| Ministry advertisements / consultations | https://kilimo.go.ke/advertisements/ | Draft instruments, public participation, deadlines and programme notices |
+| National Treasury public notices | https://www.treasury.go.ke/public-notices | Budget, fiscal and proposed regulations; verify final law |
+| Kenya Law Gazette | https://kenyalaw.org/gazettes/ | National and county gazette instruments/notices; verify exact issue and effect |
+| Kenya Law legislation | https://kenyalaw.org/legislation/ | National and county legislation, amendments and operative text |
+| State Department for Devolution | https://devolution.go.ke/county-information | County directory lead only; direct retrieval failed 2026-12-13 |
+| Parliament county directory | https://www.parliament.go.ke/index.php/the-senate/counties?page=1&title= | Locate county executive/assembly sites; verify originating site |
+| Nairobi City County Assembly | https://nairobiassembly.go.ke/acts/ | County Acts, Finance Acts and associated legislative discovery; use existing Nairobi executive entry for notices |
+| Kiambu County | https://kiambu.go.ke/category/notices/ | Public notices, consultation and market/health/finance changes; legislative index https://kiambu.go.ke/bills-acts/ |
+| Kajiado County | https://www.kajiado.go.ke/download-category/acts/ | County Acts and finance instruments; check executive notices and assembly separately |
+| Nakuru County | https://www.nakuru.go.ke/ | Public notices and county documents; finance/revenue acts https://www.nakuru.go.ke/ova_doc/finance-and-revenue-acts/ |
+| Nyandarua County | https://www.nyandarua.go.ke/?page_id=9935 | Public notices; bills/acts https://www.nyandarua.go.ke/?page_id=9918 |
+| Narok County | https://www.narok.go.ke/ | Candidate executive entry point; domain evidenced by indexed county documents, live notice/assembly pages pending verification |
+| Meru County | https://meru.go.ke/ | Executive public notices and resource centre; assembly statutory documents https://assembly.meru.go.ke/downloads/news-updates/statutory-documents/ |
+| Kirinyaga County | https://kirinyaga.go.ke/public-notices/ | Public notices; bills/acts https://kirinyaga.go.ke/bills-acts/ |
+
+Use these alongside existing AFA, KEPHIS, KRA, KEBS, EPRA, KeFS, road, public-health, procurement, regional-development and Treasury entries. Independently discover national parliamentary, county assembly, municipal and county department notice pages for the relevant scope; where links or exact documents cannot be retrieved, record the gap and use originating gazette/legislative or competent authority alternatives. A listed domain or indexed document is not proof of current fees, permits, routes, tax, food safety or supplier compliance. No paid retrieval, bypass, automatic schedule or unapproved commercial action.
