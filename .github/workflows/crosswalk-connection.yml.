@@ -1,0 +1,27 @@
+name: Crosswalk Connection Test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  connection-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+
+    steps:
+      - name: Connect Vegie Plus to Crosswalk
+        env:
+          CROSSWALK_KEY: ${{ secrets.CROSSWALK_KEY }}
+        run: |
+          test -n "$CROSSWALK_KEY" || exit 1
+
+          curl --fail --silent --show-error \
+            --max-time 30 \
+            --output /dev/null \
+            -H "Authorization: Bearer $CROSSWALK_KEY" \
+            https://mcp.crosswalk.to/files/vegieplusbilling
+
+          echo "Vegie Plus Crosswalk connection successful"
