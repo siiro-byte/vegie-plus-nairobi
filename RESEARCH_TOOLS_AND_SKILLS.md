@@ -54,3 +54,8 @@ Use [gap framework](intelligence/DEMAND_SUPPLY_GAPS.md), [keyword registry](inte
 
 ## Independent price and weight gauge
 - [Price-gauging skill](skills/price-gauging/SKILL.md), [method and CLI instructions](pricing/PRICE_GAUGING.md), [market price log](pricing/MARKET_PRICE_LOG.csv), [output log](pricing/PRICE_GAUGE_OUTPUT.csv), [Python calculator](tools/price_gauge.py) and [tests](tests/test_price_gauge.py). Required during applicable requested pricing/market research, new SKU/net-weight changes, quotations, rate-card reviews and material cost/evidence changes. Three independent comparable verified regular-price groups for a qualified median; no preferential Zucchini weighting. Python 3.13.5 local testing passed 11 synthetic tests on 2026-12-13 EAT. This is executable offline code, not an installed agent capability, live feed, approved price or scheduler. Report missing runtime/evidence as hold; approved storage only, no paid calls or automated repricing.
+
+## Prospect responsiveness and sales response methods
+- [Prospect qualification](skills/prospect-qualification/SKILL.md) — evidence-backed buying intent, organizational contact, fit and qualitative priority.
+- [Sales response intelligence](skills/sales-response-intelligence/SKILL.md) — authorized mailbox outcome review, human vs automated replies, delivery failures, referral/interest and cohort analysis.
+Use [prospect framework](intelligence/PROSPECT_INTELLIGENCE.md), [qualification log](sales/PROSPECT_QUALIFICATION.csv) and [response log](sales/RESPONSE_TRACKING.csv). On-demand instructions only; no CRM deployment, email tracking, paid calls or automatic follow-ups.

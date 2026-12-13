@@ -13,3 +13,6 @@ Qualified prospect category, public organizational source, evidence of need, fit
 
 ## Event-driven institutional demand
 For events and catering leads use [event intelligence](../../intelligence/EVENT_INTELLIGENCE.md), [event discovery skill](../event-intelligence/SKILL.md) and [event procurement skill](../event-procurement/SKILL.md). Verify event dates/status and actual buyer role, procurement deadline and product need independently; target caterers, venue kitchens, concessionaires, institutions and florists only when evidence supports fit. No inferred order volumes, outreach or sales commitments. Record qualified evidence and approval prerequisites using the event log in approved storage.
+
+## Responsiveness and buying intent
+Apply [prospect qualification](../prospect-qualification/SKILL.md) and [prospect intelligence](../../intelligence/PROSPECT_INTELLIGENCE.md) before recommending outreach. Verify organization, buyer role, active business need signals, public contact route and actual fit separately; check prior outreach only when authorized and avoid duplicates. Prioritize with evidence, not invented response scores. For requested response checks apply [sales response intelligence](../sales-response-intelligence/SKILL.md). No automatic email, follow-up, tracking or CRM activation.
