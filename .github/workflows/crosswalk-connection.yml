@@ -10,18 +10,31 @@ jobs:
   connection-test:
     runs-on: ubuntu-latest
     timeout-minutes: 2
-
     steps:
-      - name: Connect Vegie Plus to Crosswalk
+      - name: Verify Crosswalk authentication and room access
+        shell: bash
         env:
           CROSSWALK_KEY: ${{ secrets.CROSSWALK_KEY }}
+          CROSSWALK_ROOM: vegieplusbilling
         run: |
-          test -n "$CROSSWALK_KEY" || exit 1
-
-          curl --fail --silent --show-error \
-            --max-time 30 \
-            --output /dev/null \
-            -H "Authorization: Bearer $CROSSWALK_KEY" \
-            https://mcp.crosswalk.to/files/vegieplusbilling
-
-          echo "Vegie Plus Crosswalk connection successful"
+          set -euo pipefail
+          if [[ -z "$CROSSWALK_KEY" ]]; then
+            echo "::error::CROSSWALK_KEY is missing or empty."
+            exit 1
+          fi
+          if [[ "$CROSSWALK_KEY" != cwa_* || "$CROSSWALK_KEY" =~ [[:space:]] || "$CROSSWALK_KEY" == cwa_ ]]; then
+            echo "::error::Secret must contain the actual cwa_ API key with no whitespace, not its name or a Bearer prefix."
+            exit 1
+          fi
+          status=$(curl --silent --show-error --max-time 30 \
+            --output /dev/null --write-out '%{http_code}' \
+            --request POST 'https://mcp.crosswalk.to/v1/files' \
+            --header "Authorization: Bearer $CROSSWALK_KEY" \
+            --header 'Content-Type: application/json' \
+            --data "$(printf '{"action":"list","crosswalk":"%s"}' "$CROSSWALK_ROOM")")
+          case "$status" in
+            200) echo "Crosswalk authentication and room listing successful (HTTP 200)." ;;
+            401) echo "::error::HTTP 401: Crosswalk rejected the credential. Check whether the saved API key is valid and active."; exit 1 ;;
+            403) echo "::error::HTTP 403: Check room permissions and key scope."; exit 1 ;;
+            *) echo "::error::Unexpected HTTP status: $status. No response body logged."; exit 1 ;;
+          esac
