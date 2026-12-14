@@ -18,3 +18,13 @@ Before use inspect pinned upstream release, licence, dependencies, security, dat
 | https://github.com/qgis/QGIS | GIS visualization of population, merchant coverage, supply routes and candidate delivery zones | Public upstream page retrieved; requires separate approved installation/runtime, licensed datasets, coordinate reference system and map validation. Maps are not purchase evidence. |
 
 References only. Existing approval, dependency, license, cost, testing and rollback gates apply; no cloning, installation, paid calls, execution or integration authorized. Manual evidence checks remain the default.
+
+## Freight route planning candidates (2026-12-15 EAT)
+
+| Repository | Proposed use | Prerequisites and limitations |
+|---|---|---|
+| https://github.com/Project-OSRM/osrm-backend | Road-network distance and route timing | OSM data and routing engine/runtime, profile and route validation; no assumed live traffic; upstream docs indexed |
+| https://github.com/VROOM-Project/vroom | Multi-stop vehicle routing with capacity and time windows | Routing cost matrix, compatible runtime, actual capacities and constraints, validation; upstream description indexed |
+| https://github.com/google/or-tools | Constraint-based route/vehicle scheduling and optimisation | Approved dependency/runtime, inputs and solver validation; upstream description indexed; not a source of live rates or traffic |
+
+H3, QGIS and OSMnx remain optional references. No external cloning, installation, hosted endpoint/API calls, paid usage or integration under this update. Check license, pinned version, infrastructure, terms, data source, security and rollback separately. Use local standard-library logistics calculator for costing; it does not call these repositories.

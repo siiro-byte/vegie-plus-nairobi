@@ -240,3 +240,22 @@ Public discovery entry points checked on 2026-12-15 EAT. Direct official newsroo
 | WorldPop | https://www.worldpop.org/ | Open spatial demographic data discovery; landing page retrieved; estimates and uncertainty, not transactions; no API invocation or dataset download authorized |
 
 Check each platform independently for new reports, press announcements, public executive disclosures and expansion evidence. Find newer Kenya-specific sources before relying on historical reports. Verify actual observation period, geography, category, metric definition, denominator, baseline and source lineage; distinguish completed orders, searches, GMV, downloads, merchant listings and population. Same report syndicated by multiple outlets is one underlying source. No private platform data, automated scraping, paid calls or invented demand. Apply [underserved-market assessment](intelligence/DEMAND_SUPPLY_GAPS.md) and record failed access independently.
+
+## Freight, road disruptions and routing sources (2026-12-15 EAT)
+
+Public index/discovery evidence checked 2026-12-15; this is a source registry, not a current rate/route assessment. Retrieve operative notices and exact comparable quotations at research time. Candidate entries without direct retrieval remain pending.
+
+| Source | URL | Scope / limitation |
+|---|---|---|
+| EPRA pump prices | https://www.epra.go.ke/pump-prices | Indexed official price table; compare town, fuel and effective period; confirm exact new monthly notice |
+| KeNHA notices | https://kenha.co.ke/public-notices/ | Indexed official roadworks/closures; verify exact segment and dates |
+| KURA | https://kura.go.ke/ | Candidate urban road notice source; direct access pending |
+| Kenya Railways | https://krc.co.ke/ | Official freight tariff discovery; indexed tariff book at https://krc.co.ke/wp-content/uploads/2026/06/Kenya-Railways-Tariff-Book.pdf ; confirm applicable notice, direction, mode, fuel adjustment and actual service eligibility |
+| Northern Corridor Transport Observatory | https://top.ttcanc.org/ | Indexed corridor report discovery; historic freight/transit data, not live rate or route ETA |
+| Mash East Africa | https://masheastafrica.com/package-delivery/ | Candidate parcel/cold-chain provider; verify current service, cargo acceptance and quotation, no booking |
+| Maersk Kenya inland haulage | https://www.maersk.com/news/articles/2026/05/28/kenya-inland-haulage-fuel-surcharge-mombasa-nairobi | Indexed dated rail/truck surcharge notice; container service context, not a small produce parcel quote |
+| Kenya Ports Authority | https://www.kpa.co.ke/ | Candidate port tariffs and cargo disruption source; exact current tariff and applicability pending |
+| Google Maps Routes API pricing and restrictions | https://developers.google.com/maps/documentation/routes/usage-and-billing | Indexed billing documentation; not connected, no API calls authorized |
+| Kenya Transporters Association, National Police Service, county road authorities, relevant freight/courier operators | Discover exact first-party announcement/quote | Candidate categories, verify identity, active status, dates and permissions |
+
+Apply [logistics evidence rules](intelligence/LOGISTICS_INTELLIGENCE.md). Check freight and fuel rates, material traffic/road updates and provider service changes independently; compare equivalent conditions, distinguish historic datasets and live quotes, document failed access and do not infer current rates from an indexed tariff or a published headline. No paid API, quote solicitation, automated scraping or booking.
