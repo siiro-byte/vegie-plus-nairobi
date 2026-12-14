@@ -1,0 +1,10 @@
+# Recruitment and selection
+Owner-approved documentation framework, 15 December 2026 EAT. Planning only; no hiring, salary, disciplinary action or live contract approved. Verify applicable Kenyan law, employer identity and role-specific requirements before use.
+
+1. Owner approves requisition: role guide, business need, location, workload, contract type, lawful pay range, budget, hours, supervisor, essential skills, backup and safety checks.
+2. Research current comparable jobs, KLMIS and approved programme sources; use public career sites only for aggregate market evidence. Verify employer/agency and active terms. No paid ads or outreach without separate authority.
+3. Prepare inclusive advert with essential/desirable requirements, duties, location, process, accessibility contact placeholder, closing date, data notice and no applicant fees. Avoid unrelated age, gender, ethnicity, religion, disability, family status or school-prestige filters.
+4. Consistent structured screening, practical task and interview for the role; accept equivalent demonstrable skills unless a credential is legally required. Explain assessment and allow reasonable adjustments. Do not ask for unpaid productive work; synthetic exercises only. Human panel records job-related evidence and checks references/credentials with appropriate lawful basis and notice, only at necessary stage. No automated candidate ranking or decision.
+5. Verify registration/licence, employment eligibility, food-handler and role-specific safety requirements where applicable; collect necessary details securely. Owner approves offer after legal and payroll checks, contract signed before work as internal standard, onboarding and review plan.
+
+Reject scams, applicant charges, discriminatory requirements and inappropriate data collection; no contact/advertising/application screening under this research approval. Keep identifiable applicant and employee records, completed assessments, pay, signed contracts and medical/licence evidence in restricted HR storage only, never public Git or shared policy mirrors.

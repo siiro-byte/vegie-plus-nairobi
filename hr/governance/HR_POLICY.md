@@ -1,0 +1,8 @@
+# HR policy and decision gates
+Owner-approved documentation framework, 15 December 2026 EAT. Planning only; no hiring, salary, disciplinary action or live contract approved. Verify applicable Kenyan law, employer identity and role-specific requirements before use.
+
+Apply dignity, fair treatment, equal opportunity, non-discrimination, reasonable accommodation, confidentiality, freedom of association, lawful pay and safe work. Use essential job-related criteria; do not request unrelated sensitive data. No harassment, retaliation, recruitment fees to applicants, forced work or unlawful child labour. Verify legal classification before engagement: indefinite, fixed-term, part-time, casual or genuine attachment; actual working relationship governs, not title. No sham internships or repeated casual work to evade rights.
+
+Owner approves workforce plan, requisition, offers, salary and signed contract after Kenyan labour review; HR maintains restricted personnel files and registers; accountant prepares payroll; independent authorized reviewer approves/reconciles. Confirm staff certifications before food/vehicle duties. Staff may report unsafe work and grievances without retaliation. All disciplinary, termination, redundancy and deductions decisions require individualized evidence, lawful process and authorized review. See handbook and compliance files.
+
+Review after legal changes or material staffing/operational shifts. Record effective version, consultation/acknowledgement, training, access and review date. Keep identifiable applicant and employee records, completed assessments, pay, signed contracts and medical/licence evidence in restricted HR storage only, never public Git or shared policy mirrors.
