@@ -219,3 +219,24 @@ For every broad research run report opportunities first, verified Zucchini price
 
 ## Seven-day staple price alerts and causal evidence (2026-12-13 EAT)
 Use existing direct dated market/retailer/supplier series (including KAMIS where exact data accessible), official agriculture/plant-health/meteorological and road notices, county markets, EPRA and relevant input/economic evidence, and credible dated local reporting for leads and corroboration. Investigate harvests, actual arrivals/shortages, crop quality, actual weather disruption, transport, input costs and demand before attributing price movements; a forecast or coincident event alone does not establish causation. Compare same SKU/grade/unit/channel/market and regular-price basis; prefer seven-day pairs, state actual period. Check next-week signals and preserve observed vs forecast separately. No new source access, live series or feed verified by this entry; existing status and no-paid-access restrictions unchanged. Use the [seven-day tool](tools/weekly_price_outlook.py) only with verified observations per [forecast method](intelligence/PRICE_FORECASTING.md).
+
+## Delivery-platform reports and underserved-market discovery (2026-12-15 EAT)
+
+Public discovery entry points checked on 2026-12-15 EAT. Direct official newsroom landing pages were retrieved; report-specific evidence must be retrieved for each finding. Indexed media reports are attributed leads, not original datasets or proof of fresh-produce demand.
+
+| Source | URL | Scope / access limitations |
+|---|---|---|
+| Glovo corporate / press room | https://about.glovoapp.com/ | Official announcements, impact reports, merchant and city expansion; landing page retrieved; Kenya-specific raw orders unavailable |
+| Glovo Kenya summit reporting | https://khusoko.com/2026/10/24/glovo-kenya-future-of-commerce-summit/ | Attributed neighbourhood growth and grocery-partner gaps; media lead, indexed 2026-12-15; original presentation and denominators pending |
+| Glovo Kenya keynote reporting | https://moseskemibaro.com/2026/10/24/anything-in-minutes-what-caroline-mutukus-future-of-commerce-keynote-tells-us-about-where-glovo-digital-commerce-are-heading-in-kenya/ | Same summit, not independent underlying order data; indexed; verify periods/categories |
+| Uber Eats newsroom | https://www.uber.com/ke/en/newsroom/uber-eats/ | Official discovery for Cravings Reports, expansion and grocery trends; landing page retrieved; confirm Kenya scope and report date |
+| Uber Kenya economic impact | https://uberkenya.publicfirst.co/ | Commissioned survey/economic report; indexed; check methodology and period; not neighbourhood order volume |
+| Uber Eats Kenya 2025 report coverage | https://www.kbc.co.ke/culinary-report-2025-how-kenyans-ate-this-year/ | Attributed grocery trends; indexed media lead, original report pending |
+| Bolt Kenya newsroom | https://bolt.eu/en-ke/blog/posts/ | Official news discovery; landing page retrieved; distinguish food from ride-hailing |
+| Bolt Food Kenya grocery service | https://bolt.eu/en-ke/food/groceries/ | Public service description indexed; no live location-specific availability or order volumes |
+| Bolt Food Kenya executive interview coverage | https://techtrendske.co.ke/2026/11/16/kenya-food-delivery-market/ | Attributed grocery/retail growth; indexed; raw data, precise metric and neighbourhood breakdown pending |
+| Competition Authority of Kenya | https://cak.go.ke/index.php/planning/market-inquiries | Official 2024 online food and groceries delivery platforms market study discovery; indexed; dated independent market context, not current neighbourhood demand |
+| KNBS census | https://www.knbs.or.ke/2019-kenya-population-and-housing-census-results/ | Official census baseline indexed; use latest relevant dated tables/projections and disclose age; population is not sales |
+| WorldPop | https://www.worldpop.org/ | Open spatial demographic data discovery; landing page retrieved; estimates and uncertainty, not transactions; no API invocation or dataset download authorized |
+
+Check each platform independently for new reports, press announcements, public executive disclosures and expansion evidence. Find newer Kenya-specific sources before relying on historical reports. Verify actual observation period, geography, category, metric definition, denominator, baseline and source lineage; distinguish completed orders, searches, GMV, downloads, merchant listings and population. Same report syndicated by multiple outlets is one underlying source. No private platform data, automated scraping, paid calls or invented demand. Apply [underserved-market assessment](intelligence/DEMAND_SUPPLY_GAPS.md) and record failed access independently.

@@ -131,3 +131,7 @@
 
 ## Future entries
 Record [revision date], [changed files], [reason], [evidence reference], [approver], [effective date] and [rollback reference]. Keep actual transaction records outside this repository.
+
+## 2026-12-15 — Underserved-market and platform-report research (owner approved)
+
+Expanded source registry, research routing, demand/supply-gap method, delivery-platform skill and Gemini instructions to independently check Glovo, Uber Eats and Bolt Food public research and geographic purchasing/coverage gaps. Registered H3 and QGIS as optional upstream references only. Added CAK, KNBS and WorldPop contextual sources and attributed report-discovery leads. Preserved reporting order, CSV schemas, commercial controls and no-paid/no-installation rules. Original platform neighbourhood datasets remain unavailable; report leads do not establish a validated produce market. Preflight: eight target GitHub files and current simonmosiro-agents mirror matched (ignoring terminal formatting); seven existing corresponding vegieplusbilling files matched, repository registry absent there. Scope: these eight files only, plus Bridge index maintenance. Post-write verification to be recorded in Bridge index and execution report; no claim of tool installation or live data validation.
