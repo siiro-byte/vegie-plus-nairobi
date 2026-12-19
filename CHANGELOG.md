@@ -142,3 +142,7 @@ Expanded mandatory freight, fuel, traffic and route-cost research, sources, acce
 
 ## 2026-12-15 — HR and workforce system (owner approved)
 Added role-specific HR governance, recruitment, curriculum, contracts, legal/payroll/safety/privacy, development and position guides; routed master/start/research/Gemini and source/access registers. Added three standard-library tools and combined nine-test suite (Python 3.13.5 local, all nine passed). Tested blobs: workforce f04d045591e50c28d1bb13ef70ae5f1aba31df2e; curriculum 792b6aa8a2f5f87ba4a659821e7de3c2e91803f4; staffing 7f2210a8b8b0a518c3ad5a71dc6f2fd8eea365d1; tests 5ae215a21e1598f5140dda25eb1288657ad7ac32. Contracts draft pending legal review; wage/levy values not hardcoded; no actual hiring, private data, paid APIs or unrelated changes. Rollback parent 3c1d0d7367bd1368c2804a8c84baad1cb3e5a7b1 and prior Bridge versions.
+
+## 2026-12-19 — Permanent confidentiality rule
+- Owner-directed update to START.md: public GitHub remains policy, code and blank masters only; live business records and private evidence remain in restricted authorized storage. The confidentiality rule takes precedence over conflicting repository instructions, applies across agents and synchronization, and requires verified access and separate authorization for data transfers.
+- Scope: documentation only; no private data, access/visibility changes, Bridge updates, accounting writes, or unrelated policy changes. Rollback: restore START.md and CHANGELOG.md from the preceding revision if separately approved.
