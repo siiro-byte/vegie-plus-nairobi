@@ -142,3 +142,8 @@ Expanded mandatory freight, fuel, traffic and route-cost research, sources, acce
 
 ## 2026-12-15 — HR and workforce system (owner approved)
 Added role-specific HR governance, recruitment, curriculum, contracts, legal/payroll/safety/privacy, development and position guides; routed master/start/research/Gemini and source/access registers. Added three standard-library tools and combined nine-test suite (Python 3.13.5 local, all nine passed). Tested blobs: workforce f04d045591e50c28d1bb13ef70ae5f1aba31df2e; curriculum 792b6aa8a2f5f87ba4a659821e7de3c2e91803f4; staffing 7f2210a8b8b0a518c3ad5a71dc6f2fd8eea365d1; tests 5ae215a21e1598f5140dda25eb1288657ad7ac32. Contracts draft pending legal review; wage/levy values not hardcoded; no actual hiring, private data, paid APIs or unrelated changes. Rollback parent 3c1d0d7367bd1368c2804a8c84baad1cb3e5a7b1 and prior Bridge versions.
+
+## 2026-12-19 — Operational execution controls (review branch)
+- Added `operations/EXECUTION_CONTROLS.md` and routed START.md to it. Controls distinguish actual receipt-backed costs from estimates, owner-authorized private registers, aggregate debt scope, research closure checks, weekly manual or approved scheduled reviews, and separately gated Bridge recovery.
+- Scope: documentation only in this branch; no private links, commercial balances, client terms, transaction data, credentials, accounting writes, schedule changes or live execution claims in this repository. Preserve existing blank schemas and all other policy files.
+- Rollback: close the review request without merging; if approved and merged, revert these documentation commits. Baseline: d491c6993f78668d71df74c078c5989312773b03.
