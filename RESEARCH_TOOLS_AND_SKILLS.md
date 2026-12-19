@@ -72,3 +72,7 @@ Use [fish framework](intelligence/FISH_SOURCING.md), [fish farmer registry](proc
 
 ## Seven-day price alert calculator
 - [Offline seven-day outlook](tools/weekly_price_outlook.py), [forecast methodology](intelligence/PRICE_FORECASTING.md), [forecasting skill](skills/price-forecasting/SKILL.md), [test suite](tests/test_weekly_price_outlook.py). Research-only Python CLI; tested locally with synthetic inputs, not a live data feed, calibrated forecast, other-agent runtime or schedule. Compare regular prices within one verified series; classify major/significant weekly changes and return HOLD if history insufficient. Verify causes and evidence separately.
+## Retail shop-location scouting methods
+- Screen candidate retail shop spaces (Zone B buildings, Kilimani, Ngong Road, Upperhill) using public listings, `maps_local` (catchment density, nearby residential/office profile), and `maps_navigation` (route distance and access from Kerarapon Road, Karen).
+- Verify letting agents (e.g., Villa Care Property) and confirm asking rent, service charge, and usable sq. ft. directly from current listings or agent confirmation; mark unverified figures as `unverified`.
+- Use the blank header-only [shop locations log](intelligence/SHOP_LOCATIONS_LOG.csv) for schema alignment; keep actual quoted rents, landlord contacts, and shortlisted site decisions in private Crosswalk/Drive workspaces.
