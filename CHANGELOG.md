@@ -146,3 +146,8 @@ Added role-specific HR governance, recruitment, curriculum, contracts, legal/pay
 ## 2026-12-19 — Permanent confidentiality rule
 - Owner-directed update to START.md: public GitHub remains policy, code and blank masters only; live business records and private evidence remain in restricted authorized storage. The confidentiality rule takes precedence over conflicting repository instructions, applies across agents and synchronization, and requires verified access and separate authorization for data transfers.
 - Scope: documentation only; no private data, access/visibility changes, Bridge updates, accounting writes, or unrelated policy changes. Rollback: restore START.md and CHANGELOG.md from the preceding revision if separately approved.
+
+## 2026-12-19 — Location intelligence and ideal-customer research (owner approved)
+- Added `intelligence/LOCATION_INTELLIGENCE.md` and `sales/IDEAL_CUSTOMER_PROFILE.md`; routed START.md and VEGIEPLUS_RESEARCH.md through the new methods and mandatory broad-run completion checks. Retained original reporting order and existing blank schemas. Weekly business development review remains manual on request.
+- Public property and business discovery plus official brand menu retrieval demonstrated; no current tenant availability, confirmed buying need, route calculation, independent agent or advanced geospatial tool claimed. Confidential operational records remain in restricted owner-authorized storage; no real client/property details, private links, paid API, outreach, lease or commercial action included in Git.
+- Rollback baseline: 3fa50f105b28e64fbecea49e42bbae83a5cb3463. Scope limited to these two new documents, START.md, VEGIEPLUS_RESEARCH.md and this changelog.
